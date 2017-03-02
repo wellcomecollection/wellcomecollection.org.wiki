@@ -17,7 +17,7 @@ We want to publish webcomics as a content format. Our first artist is Rob Bidder
 * Treating each panel as a separate image / ability to annotate regions of the image
 
 # Accessibility Research
-We want the webcomic to be accessible to visually impaired readers, but we don't know what the best way to do it! Our plan is to build a basic page using existing and in-development assets, then do some research to find out what comic fans with accessbility needs would like. We need to consider things like transcripts, alt-text, and other ways of expressing the gist and emotional appeal of the comic.
+We want the webcomic to be accessible to visually impaired readers, but we don't know the best way to do it! Our plan is to build a basic page using existing and in-development assets, then do some research to find out what comic fans with accessbility needs would like. We need to consider things like transcripts, alt-text, and other ways of expressing the gist and emotional appeal of the comic - and whatever else the user draws to our attention.
 
 **People to ask:**
 
