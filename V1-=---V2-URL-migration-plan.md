@@ -1,7 +1,7 @@
 After chatting to @alfraser86 the plan is as follows:
 
-1. If we can find URL parity with V1, then we will use [V1's Nginx](https://github.com/wellcometrust/collection/tree/master/nginx) to proxy content from V1 => V2.
-  e.g: `/visit-us`.
+1. If we can find URL parity with V1, then we will use use our [Nginx proxy](https://github.com/wellcometrust/wellcomecollection.org/tree/master/nginx-proxy) to proxy content to prev.wellcomecollection.org.
+  e.g: `/explore`
 1. If there is no parity for new content created specifically for V2, we will use the `next.wellcomecollection.org` domain to allow users to view this content.
   e.g: `/articles/a-drop-in-the-ocean-daniel-regan`
 
