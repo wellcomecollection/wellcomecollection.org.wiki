@@ -1,0 +1,21 @@
+# 500 Errors
+
+## Alerting
+In the event of a 500 error, we have a [CloudWatch alarm setup](https://wellcome.slack.com/apps/A0F81496D-email) to send an email to a [Slack Email app](https://wellcome.slack.com/apps/A0F81496D-email), which then sends an alert to dotorg-explosions channel.
+
+## Debugging
+The email sent to the channel is not massively informative, but at least let's us know to go digging.
+There are multiple places to look, here are the main ones, in order of simplicity to debug.
+
+* __Locally__: Run the app locally, look for any errors appearing in the server app console.
+* __[PM2](http://pm2.keymetrics.io/) logs__:
+  * ssh onto 1 of the container instances for the wellcomecollection cluster.
+    ```BASH
+    ssh -i /path/to/pem/wellcomecollection.org.pem ec2-user@{instanceid}.{region}.compute.amazonaws.com
+    ```
+    You can get the instance's Public DNS name from the AWS console (EC2 => Instances)
+  * run `docker ps` to list the containers.
+  * search for the `wellcome/wellcomecollection` container, copy the container ID
+  * run `docker logs ${CONTAINER_ID}`
+* __ALB logs__
+  * there is bucket S3 bucket called `wellcomecollection-logs`. You can download these and scour through them for 500 errors. A pro-tip here is to look at the time the error was triggered from the email, and search for the corresponding logs. This isn't as easy as it should be, but it's a last resort for now.
