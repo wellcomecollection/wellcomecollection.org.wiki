@@ -9,7 +9,7 @@ There are multiple places to look, here are the main ones, in order of simplicit
 
 * __Locally__: Run the app locally, look for any errors appearing in the server app console.
 * __[PM2](http://pm2.keymetrics.io/) logs__:
-  * Make sure you have the PEM file for the instances.
+  * Make sure you have the PEM file for the instances (if you don't have it, ask a friendly developer on the project near you).
   * ssh onto 1 of the container instances for the wellcomecollection cluster.
     ```BASH
     ssh -i /path/to/pem/wellcomecollection.org.pem ec2-user@{instanceid}.{region}.compute.amazonaws.com
