@@ -10,6 +10,8 @@ Feature cohorts are a way of splitting users into different groups. Feature flag
 
 N.B. Currently the only way for a user to become a member of one of the cohorts is to set a cookie on their machine, which can be done from the /flags page.
 
+
+
 #### Creating a new cohort
 
 1. From the Prismic dashboard, select the Wellcome Collection Project 
