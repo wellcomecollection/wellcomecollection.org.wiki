@@ -76,11 +76,24 @@ It's best to wrap feature flags around the minimum amount of code required to hi
 
 ### Use in modules
 
+    import {isFlagEnabled} from '../util/flag-status';
+
+    if (isFlagEnabled(ctx.featuresCohort, '<name of flag>', ctx.intervalCache.get('flags'))) {
+            // do stuff
+    };
 
 
 ### Use in views
 
+    {% if featuresCohort | isFlagEnabled('testFlag', featureFlags) %}
+        // do stuff
+    {% endif %}
 
+## Use in client side javascript
 
-### Use in client side javascript
-
+    import { featuresCohort, featureFlags } from './components/feature-flags';
+    import { isFlagEnabled } from './utils/flag-status';
+    
+    if(isFlagEnabled(featuresCohort, 'testFlag', featureFlags)) {
+        // do stuff
+    };
