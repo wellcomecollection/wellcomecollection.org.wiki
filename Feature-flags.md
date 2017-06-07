@@ -10,30 +10,65 @@ Feature cohorts are a way of splitting users into different groups. Feature flag
 
 N.B. Currently the only way for a user to become a member of one of the cohorts is to set a cookie on their machine, which can be done from the /flags page.
 
-
+[[images/ff_page.gif]]
 
 #### Creating a new cohort
 
 1. From the Prismic dashboard, select the Wellcome Collection Project 
+
+[[images/dashboard.gif]]
+
 2. On the next screen click the 'New' button
+
+[[images/new.gif]]
+
 3. Search for and then click on 'Feature cohort'
+
+[[images/search_cohort.gif]]
+
 4. Enter a name and description for the cohort
+
+[[images/cohort_fill.gif]]
+
 5. Then click save, then publish and publish immediately
+
+[[images/save.gif]]
+
+[[images/publish.gif]]
+
+[[images/publish_now.gif]]
 
 ### Feature Flags
 
 Feature flags are used to determine whether a particular feature is enabled or disabled for a particular group.
 
-
 #### Creating feature flags
 
 1. From the Prismic dashboard, select the Wellcome Collection Project 
+
+[[images/dashboard.gif]]
+
 2. On the next screen click the 'New' button
+
+[[images/new.gif]]
+
 3. Search for and then click on 'Feature flag'
+
+[[images/search_flag.gif]]
+
 4. Enter a name and description for the flag
-5. Click select link to add a chort and then choose whether the flag should be on or off
-6. Click 'add .. and repeat step 5, if you wish to add more cohorts
+5. Click link under 'cohort settings' to add a cohort and then choose whether the flag should be on or off
+6. Click 'add a new element...' and repeat step 5, if you wish to add more cohorts
+
+[[images/flag_fill.gif]]
+
 7. Finally, click save, then publish and publish immediately
+
+[[images/save.gif]]
+
+[[images/publish.gif]]
+
+[[images/publish_now.gif]]
 
 ## Using feature flags
 
