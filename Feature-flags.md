@@ -77,8 +77,9 @@ It's best to wrap feature flags around the minimum amount of code required to hi
 ### Use in modules
 
     import {isFlagEnabled} from '../util/flag-status';
-
-    if (isFlagEnabled(ctx.featuresCohort, '<name of flag>', ctx.intervalCache.get('flags'))) {
+    const [flags] = ctx.intervalCache.get('flags');
+    const flagEnabled = isFlagEnabled(ctx.featuresCohort, '<name_of_flag>', flags);
+    if (flagEnabled) {
             // do stuff
     };
 
