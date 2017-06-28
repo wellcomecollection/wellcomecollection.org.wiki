@@ -75,26 +75,28 @@ Feature flags are used to determine whether a particular feature is enabled or d
 It's best to wrap feature flags around the minimum amount of code required to hide the feature from the user
 
 ### Use in modules
-
+```JS
     import {isFlagEnabled} from '../util/flag-status';
     const [flags] = ctx.intervalCache.get('flags');
     const flagEnabled = isFlagEnabled(ctx.featuresCohort, '<name_of_flag>', flags);
     if (flagEnabled) {
             // do stuff
     };
-
+```
 
 ### Use in views
-
+```Twig
     {% if featuresCohort | isFlagEnabled('testFlag', featureFlags) %}
         // do stuff
     {% endif %}
+```
 
 ## Use in client side javascript
-
+```JS
     import { featuresCohort, featureFlags } from './components/feature-flags';
     import { isFlagEnabled } from './utils/flag-status';
     
     if(isFlagEnabled(featuresCohort, 'testFlag', featureFlags)) {
         // do stuff
     };
+```
