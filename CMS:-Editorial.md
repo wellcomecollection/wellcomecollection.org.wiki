@@ -4,10 +4,12 @@ Content management is being handled through [Prismic](https://prismic.io).
 This is a run book for steps specific to content management for [Wellcome Collection](https://next.wellcomecollection.org).
 but you can find more thorough documentation in the [Prismic documentation](https://intercom.help/prismicio).
 
+
 ## Login
 
 Login to [Prismic](https://wellcomecollection.prismic.io).
 If you don't have a login, please email the Digital Experience team.
+
 
 ## Find and edit your content
 
@@ -36,6 +38,7 @@ Each piece of Editorial content consists of three parts:
 * __Promo__: The promo for the content listed on list pages
 * __Content__: The body of the content
 
+
 ## Content blocks
 
 The content is broken up into blocks. Each block may contain:
@@ -43,6 +46,7 @@ The content is broken up into blocks. Each block may contain:
 * __Caption__: A caption for the content block
 * __Weight__: The relationship of the block to the content
 * __Data__: The meat of the block, which can be of multiple types
+
 
 ## Content block data
 
