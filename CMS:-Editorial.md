@@ -30,4 +30,4 @@ respond and react to on the needs of our users.
 If you notice anything out of date, please let us know.
 
 A list of bugs, known issues, and improvements can be
-(found and reported on Github)[https://github.com/wellcometrust/wellcomecollection.org/issues?q=is%3Aopen+is%3Aissue+project%3Awellcometrust%2Fwellcomecollection.org%2F5+label%3Abug].
+[found and reported on Github](https://github.com/wellcometrust/wellcomecollection.org/issues?q=is%3Aopen+is%3Aissue+project%3Awellcometrust%2Fwellcomecollection.org%2F5+label%3Abug).
