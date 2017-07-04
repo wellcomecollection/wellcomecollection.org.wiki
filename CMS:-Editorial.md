@@ -3,7 +3,6 @@ Each piece of Editorial content consists of three parts:
 * __Promo__: The promo for the content listed on list pages
 * __Content__: The body of the content
 
-
 ## Content blocks
 
 The content is broken up into blocks. Each block may contain:
