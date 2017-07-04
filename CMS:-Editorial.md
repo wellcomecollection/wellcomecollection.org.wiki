@@ -1,19 +1,45 @@
+# Overview
+Content management is being handled through [Prismic](https://prismic.io).
+
+This is a run book for steps specific to content management for [Wellcome Collection](https://next.wellcomecollection.org).
+but you can find more thorough documentation in the [Prismic documentation](https://intercom.help/prismicio).
+
+## Login
+Login to [Prismic](https://wellcomecollection.prismic.io).
+If you don't have a login, please email the Digital Experience team.
+
+## Find and edit your content
+On the content list, you can either find a piece of content to edit, or create a new piece.
+
+If you are __editing content__, select ["Editorial content"](https://wellcomecollection.prismic.io/documents/working~k=editorial&l=en-gb/) from the Collection filter.
+
+You can further filter your results by selecting the editor of the content in the "Author" filter, or by using the free text search in the top right.
+
+You can drag this link to your bookmark bar to save it for later:
+[Editorial content list](https://wellcomecollection.prismic.io/documents/working~k=editorial&l=en-gb/)
+
+
+## Creating new content
+If you're creating a new piece of content, click the "New" button, then select "Editorial".
+
+You can drag this link to your bookmark bar to create content:
+[New editorial content](https://wellcomecollection.prismic.io/documents~b=working&c=unclassified&l=en-gb/new-editorial*new/)
+
+
+# Editorial content structure
 Each piece of Editorial content consists of three parts:
 * __Info__: Metadata about the content
 * __Promo__: The promo for the content listed on list pages
 * __Content__: The body of the content
 
 ## Content blocks
-
 The content is broken up into blocks. Each block may contain:
 * __Title__: A title to the content block
 * __Caption__: A caption for the content block
 * __Weight__: The relationship of the block to the content
 * __Data__: The meat of the block, which can be of multiple types
 
-
 ## Content block data
-
 Currently we have the following content block types:
 * Text
 * Editorial images
