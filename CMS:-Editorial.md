@@ -5,6 +5,7 @@ Each piece of Editorial content consists of three parts:
 
 
 ## Content blocks
+
 The content is broken up into blocks. Each block may contain:
 * __Title__: A title to the content block
 * __Caption__: A caption for the content block
@@ -13,6 +14,7 @@ The content is broken up into blocks. Each block may contain:
 
 
 ## Content block data
+
 Currently we have the following content block types:
 * Text
 * Editorial images
