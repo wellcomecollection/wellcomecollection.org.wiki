@@ -5,13 +5,13 @@ This is a run book for steps specific to content management for [Wellcome Collec
 but you can find more thorough documentation in the [Prismic documentation](https://intercom.help/prismicio).
 
 
-## Login
+# Login
 
 Login to [Prismic](https://wellcomecollection.prismic.io).
 If you don't have a login, please email the Digital Experience team.
 
 
-## Find and edit your content
+# Find and edit your content
 
 On the content list, you can either find a piece of content to edit, or create a new piece.
 
@@ -23,7 +23,7 @@ You can drag this link to your bookmark bar to save it for later:
 [Editorial content list](https://wellcomecollection.prismic.io/documents/working~k=editorial&l=en-gb/)
 
 
-## Creating new content
+# Creating new content
 
 If you're creating a new piece of content, click the "New" button, then select "Editorial".
 
@@ -39,7 +39,7 @@ Each piece of Editorial content consists of three parts:
 * __Content__: The body of the content
 
 
-## Content blocks
+# Content blocks
 
 The content is broken up into blocks. Each block may contain:
 * __Title__: A title to the content block
@@ -48,7 +48,7 @@ The content is broken up into blocks. Each block may contain:
 * __Data__: The meat of the block, which can be of multiple types
 
 
-## Content block data
+# Content block data
 
 Currently we have the following content block types:
 * Text
