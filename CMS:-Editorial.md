@@ -1,8 +1,8 @@
 ## Overview
 Content management is being handled through [Prismic](https://prismic.io).
 
-This is a run book for steps specific to content management for [Wellcome Collection](https://next.wellcomecollection.org).
-but you can find more thorough documentation in the [Prismic documentation](https://intercom.help/prismicio).
+This is a run book for steps specific to content management for [Wellcome Collection](https://next.wellcomecollection.org)
+but you can find more thorough, generic guides in the [Prismic documentation](https://intercom.help/prismicio).
 
 
 ## Login
