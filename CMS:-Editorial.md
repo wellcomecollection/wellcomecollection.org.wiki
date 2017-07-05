@@ -4,14 +4,12 @@ Content management is being handled through [Prismic](https://prismic.io).
 This is a run book for steps specific to content management for [Wellcome Collection](https://next.wellcomecollection.org).
 but you can find more thorough documentation in the [Prismic documentation](https://intercom.help/prismicio).
 
-# Login
 
+# Login
 Login to [Prismic](https://wellcomecollection.prismic.io).
 If you don't have a login, please email the Digital Experience team.
 
-
-# Find and edit your content
-
+# Find and edit your content
 On the content list, you can either find a piece of content to edit, or create a new piece.
 
 If you are __editing content__, select ["Editorial content"](https://wellcomecollection.prismic.io/documents/working~k=editorial&l=en-gb/) from the Collection filter.
