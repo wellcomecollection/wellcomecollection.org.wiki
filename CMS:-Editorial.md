@@ -19,14 +19,16 @@ You can further filter your results by selecting the editor of the content in th
 
 You can drag this link to your bookmark bar to save it for later:
 
-<p align="center"><a href="https://wellcomecollection.prismic.io/documents/working~k=editorial&l=en-gb/">Editorial content list</a></p>
+<p align="center"><b><a href="https://wellcomecollection.prismic.io/documents/working~k=editorial&l=en-gb/">Editorial content list</a></b></p>
 
 
 ## Creating new content
 If you're creating a new piece of content, click the "New" button, then select "Editorial".
 
 You can drag this link to your bookmark bar to create content:
-[New editorial content](https://wellcomecollection.prismic.io/documents~b=working&c=unclassified&l=en-gb/new-editorial*new/)
+
+
+<p align="center"><b><a href="https://wellcomecollection.prismic.io/documents~b=working&c=unclassified&l=en-gb/new-editorial*new/">New editorial content</a></b></p>
 
 
 ## Editorial content structure
