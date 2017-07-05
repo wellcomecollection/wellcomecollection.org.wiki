@@ -19,7 +19,7 @@ You can further filter your results by selecting the editor of the content in th
 
 You can drag this link to your bookmark bar to save it for later:
 
-<p align="center">[Editorial content list](https://wellcomecollection.prismic.io/documents/working~k=editorial&l=en-gb/)</p>
+<p align="center"><a href="https://wellcomecollection.prismic.io/documents/working~k=editorial&l=en-gb/">Editorial content list</a></p>
 
 
 ## Creating new content
