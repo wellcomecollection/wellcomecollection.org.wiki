@@ -18,7 +18,8 @@ If you are __editing content__, select ["Editorial content"](https://wellcomecol
 You can further filter your results by selecting the editor of the content in the "Author" filter, or by using the free text search in the top right.
 
 You can drag this link to your bookmark bar to save it for later:
-[Editorial content list](https://wellcomecollection.prismic.io/documents/working~k=editorial&l=en-gb/)
+
+<p align="center">[Editorial content list](https://wellcomecollection.prismic.io/documents/working~k=editorial&l=en-gb/)</p>
 
 
 ## Creating new content
