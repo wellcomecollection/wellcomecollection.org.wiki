@@ -9,6 +9,7 @@ but you can find more thorough documentation in the [Prismic documentation](http
 Login to [Prismic](https://wellcomecollection.prismic.io).
 If you don't have a login, please email the Digital Experience team.
 
+
 # Find and edit your content
 On the content list, you can either find a piece of content to edit, or create a new piece.
 
@@ -21,7 +22,6 @@ You can drag this link to your bookmark bar to save it for later:
 
 
 # Creating new content
-
 If you're creating a new piece of content, click the "New" button, then select "Editorial".
 
 You can drag this link to your bookmark bar to create content:
@@ -29,7 +29,6 @@ You can drag this link to your bookmark bar to create content:
 
 
 # Editorial content structure
-
 Each piece of Editorial content consists of three parts:
 * __Info__: Metadata about the content
 * __Promo__: The promo for the content listed on list pages
@@ -37,16 +36,13 @@ Each piece of Editorial content consists of three parts:
 
 
 # Content blocks
-
 The content is broken up into blocks. Each block may contain:
 * __Title__: A title to the content block
 * __Caption__: A caption for the content block
 * __Weight__: The relationship of the block to the content
 * __Data__: The meat of the block, which can be of multiple types
 
-
-# Content block data
-
+# Content block data
 Currently we have the following content block types:
 * Text
 * Editorial images
