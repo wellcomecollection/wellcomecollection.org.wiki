@@ -13,13 +13,13 @@ If you don't have a login, please email the Digital Experience team.
 ## Find and edit your content
 On the content list, you can either find a piece of content to edit, or create a new piece.
 
-If you are __editing content__, select ["Editorial content"](https://wellcomecollection.prismic.io/documents/working~k=editorial&l=en-gb/) from the Collection filter.
+If you are __editing content__, select ["Editorial content"](https://wellcomecollection.prismic.io/documents/working~k=articles&l=en-gb/) from the Collection filter.
 
 You can further filter your results by selecting the editor of the content in the "Author" filter, or by using the free text search in the top right.
 
 You can drag this link to your bookmark bar to save it for later:
 
-<p align="center"><b><a href="https://wellcomecollection.prismic.io/documents/working~k=editorial&l=en-gb/">Editorial content list</a></b></p>
+<p align="center"><b><a href="https://wellcomecollection.prismic.io/documents/working~k=articles&l=en-gb/">Editorial content list</a></b></p>
 
 
 ## Creating new content
@@ -28,7 +28,7 @@ If you're creating a new piece of content, click the "New" button, then select "
 You can drag this link to your bookmark bar to create content:
 
 
-<p align="center"><b><a href="https://wellcomecollection.prismic.io/documents~b=working&c=unclassified&l=en-gb/new-editorial*new/">New editorial content</a></b></p>
+<p align="center"><b><a href="https://wellcomecollection.prismic.io/documents~b=working&c=unclassified&l=en-gb/new-articles*new/">New editorial content</a></b></p>
 
 
 ## Editorial content structure
