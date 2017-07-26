@@ -64,5 +64,11 @@ respond and react to on the needs of our users.
 
 If you notice anything out of date, please let us know.
 
+# Preview
+You can go to a preview of your content from within Prismic, just use the all seeing eye in the top right hand side while editing content.
+
+Once you're in a preview, you can use the bookmarklet below to send the link to others:
+<p align="center"><b><a href="javascript:(function(){var a = document.cookie.match('\\bio\.prismic\.preview=([^;]*)\\b');var b=a&&a[1];b ? prompt('Go, and preview forth', 'https://next.wellcomecollection.org/preview?token='+encodeURIComponent(b)) : alert('You are not on preview');})();">Share preview link</a></b></p>
+
 A list of bugs, known issues, and improvements can be
 [found and reported on Github](https://github.com/wellcometrust/wellcomecollection.org/issues?q=is%3Aopen+is%3Aissue+project%3Awellcometrust%2Fwellcomecollection.org%2F5+label%3Abug).
