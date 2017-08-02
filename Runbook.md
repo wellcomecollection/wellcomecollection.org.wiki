@@ -12,11 +12,13 @@ There are multiple places to look, here are the main ones, in order of simplicit
   * Make sure you have the PEM file for the instances (if you don't have it, ask a friendly developer on the project near you) and set the permissions of the file so only you can read it: `$ chmod 400 my-key-pair.pem`.
   * ssh onto 1 of the container instances for the wellcomecollection cluster.
     ```BASH
-    ssh -i /path/to/pem/wellcomecollection.org.pem ec2-user@{instanceid}.{region}.compute.amazonaws.com
+    ssh -i /path/to/pem/wellcomecollectionorg.pem ec2-user@{Public DNS (IPv4)}
+
     ```
     You can get the instance's Public DNS name from the AWS console (EC2 => Instances)
   * run `docker ps` to list the containers.
   * search for the `wellcome/wellcomecollection` container, copy the container ID
-  * run `docker logs ${CONTAINER_ID}`
+  * run `docker logs ${CONTAINER_ID} | grep "500"`
+
 * __ALB logs__
   * there is an S3 bucket called `wellcomecollection-logs`. You can download these and scour through them for 500 errors. A pro-tip here is to look at the time the error was triggered from the email, and search for the corresponding logs. This isn't as easy as it should be, but it's a last resort for now.
