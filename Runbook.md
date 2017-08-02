@@ -19,4 +19,4 @@ There are multiple places to look, here are the main ones, in order of simplicit
   * search for the `wellcome/wellcomecollection` container, copy the container ID
   * run `docker logs ${CONTAINER_ID}`
 * __ALB logs__
-  * there is bucket S3 bucket called `wellcomecollection-logs`. You can download these and scour through them for 500 errors. A pro-tip here is to look at the time the error was triggered from the email, and search for the corresponding logs. This isn't as easy as it should be, but it's a last resort for now.
+  * there is an S3 bucket called `wellcomecollection-logs`. You can download these and scour through them for 500 errors. A pro-tip here is to look at the time the error was triggered from the email, and search for the corresponding logs. This isn't as easy as it should be, but it's a last resort for now.
