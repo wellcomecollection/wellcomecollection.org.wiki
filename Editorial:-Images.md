@@ -4,4 +4,4 @@ Here are some rules and guidelines for images that are being uploaded into Prism
   
   `title` | `author` | `sourceName` | `sourceLink` | `license` | `copyrightHolder` | `copyrightLink`
   
-  [The list of licenses that can be use can be found here](https://github.com/wellcometrust/wellcomecollection.org/blob/master/server/filters/get-license-info.js), in the for of "CC-BY-NC"
+  [The list of licenses that can be use can be found here](https://github.com/wellcometrust/wellcomecollection.org/blob/master/server/filters/get-license-info.js), in the for of "CC-BY-NC".
