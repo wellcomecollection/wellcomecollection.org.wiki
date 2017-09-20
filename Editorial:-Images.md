@@ -26,7 +26,7 @@ If they’re used, `sourceLink` and `copyrightLink` should be fully qualified ur
 
 If used, the `license` should be written as one of the following:
 
-| Text to enter | Text displayed           |
+| Text to enter | Linked text displayed           |
 | ------------- |---------------|
 | `PDM`         | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
 | `CC0`         | [CC0](https://creativecommons.org/publicdomain/zero/1.0/)      |
