@@ -1,10 +1,32 @@
-Here are some rules and guidelines for images that are being uploaded into Prismic:
-* All images should have an Alt text.
+## Alt text
 
-  Potential talking points:
-  * http://webaim.org/techniques/alttext/#context
-* In the copyright field we can have a pipe delimited list for the copyright information in this order:
-  
-  `title` | `author` | `sourceName` | `sourceLink` | `license` | `copyrightHolder` | `copyrightLink`
-  
-  [The list of licenses that can be use can be found here](https://github.com/wellcometrust/wellcomecollection.org/blob/master/server/filters/get-license-info.js), in the for of "CC-BY-NC".
+When you preview an article out of Prismic, you’ll now be able to see if alt text is missing – any images without alt text will have an orange/green striped background.
+
+[This Webaim article](http://webaim.org/techniques/alttext/#context) has guidelines for good `alt` text.
+
+You can also add [this Chrome extension](https://chrome.google.com/webstore/detail/wot-no-alt-text/kgbpjllbohhfbbpofhhofideflfcmpfh) that behaves the same way (you can click on the extension’s icon to toggle the stripes on and off for the the current tab).
+
+## TASL + copyright
+
+In order to add TASL information to images, you can add the following pieces of pipe-delimited information in the ‘Copyright’ section of the details for an image in Prismic:
+
+`title` | `author` | `sourceName` | `sourceLink` | `license` | `copyrightHolder` | `copyrightLink`
+
+If one or more of these pieces of information isn’t available, a pipe should still be added – i.e. there should always be six `|` characters.
+
+e.g.
+
+`Lifebuoy Soap||Wellcome Collection|https://wellcomecollection.org/works/jmekuydh|CC-BY-NC||`
+
+If they’re used, `sourceLink` and `copyrightLink` should be fully qualified urls (i.e. including `https://`).
+
+If used, the `license` should be written as one of the following:
+
+| Text to enter | Text displayed           |
+| ------------- |---------------|
+| `PDM`         | [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `CC0`         | [CC0](https://creativecommons.org/publicdomain/zero/1.0/)      |
+| `CC-BY`       | [CC BY](https://creativecommons.org/licenses/by/4.0/)      |
+| `CC-BY-NC`    | [CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0/)      |
+| `CC-BY-NC-ND` | [CC BY-NC-ND]('https://creativecommons.org/licenses/by-nc-nd/4.0/')      |
+
