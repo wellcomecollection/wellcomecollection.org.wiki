@@ -4,7 +4,7 @@ When you preview an article out of Prismic, you’ll now be able to see if `alt`
 
 ![an image with alt text displaying what an image without alt text looks like in Prismic preview](https://user-images.githubusercontent.com/1394592/30656209-31976664-9e2b-11e7-808f-2750e3ede581.png)
 
-You can also add [this Chrome extension](https://chrome.google.com/webstore/detail/wot-no-alt-text/kgbpjllbohhfbbpofhhofideflfcmpfh) that behaves the same way (you can click on the extension’s icon to toggle the stripes on and off for the the current tab).
+You can also add [this Chrome extension](https://chrome.google.com/webstore/detail/wot-no-alt-text/kgbpjllbohhfbbpofhhofideflfcmpfh) that behaves the same way (you can click on the extension’s icon to toggle the stripes on and off for the the current tab). This has the added benefit of working on pages that aren't visible via preview in Prismic.
 
 [This Webaim article](http://webaim.org/techniques/alttext/#context) has guidelines for good `alt` text.
 
