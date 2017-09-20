@@ -1,6 +1,8 @@
 ## Alt text
 
-When you preview an article out of Prismic, you’ll now be able to see if alt text is missing – any images without alt text will have an orange/green striped background.
+When you preview an article out of Prismic, you’ll now be able to see if `alt` text is missing – any images without `alt` text will have an orange/green striped background.
+
+![an image with alt text displaying what an image without alt text looks like in Prismic preview](https://user-images.githubusercontent.com/1394592/30656209-31976664-9e2b-11e7-808f-2750e3ede581.png)
 
 [This Webaim article](http://webaim.org/techniques/alttext/#context) has guidelines for good `alt` text.
 
@@ -16,7 +18,9 @@ If one or more of these pieces of information isn’t available, a pipe should s
 
 e.g.
 
-`Lifebuoy Soap||Wellcome Collection|https://wellcomecollection.org/works/jmekuydh|CC-BY-NC||`
+`Lifebuoy Soap`||`Wellcome Collection`|`https://wellcomecollection.org/works/jmekuydh`|`CC-BY-NC`||
+
+![Image showing an image with TASL information added](https://user-images.githubusercontent.com/1394592/30656266-6cfcb484-9e2b-11e7-8804-3155bd2b6837.png)
 
 If they’re used, `sourceLink` and `copyrightLink` should be fully qualified urls (i.e. including `https://`).
 
@@ -28,5 +32,5 @@ If used, the `license` should be written as one of the following:
 | `CC0`         | [CC0](https://creativecommons.org/publicdomain/zero/1.0/)      |
 | `CC-BY`       | [CC BY](https://creativecommons.org/licenses/by/4.0/)      |
 | `CC-BY-NC`    | [CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0/)      |
-| `CC-BY-NC-ND` | [CC BY-NC-ND]('https://creativecommons.org/licenses/by-nc-nd/4.0/')      |
+| `CC-BY-NC-ND` | [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/)      |
 
