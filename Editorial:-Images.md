@@ -4,13 +4,13 @@ When you preview an article out of Prismic, you’ll now be able to see if `alt`
 
 ![an image with alt text displaying what an image without alt text looks like in Prismic preview](https://user-images.githubusercontent.com/1394592/30656209-31976664-9e2b-11e7-808f-2750e3ede581.png)
 
-[This Webaim article](http://webaim.org/techniques/alttext/#context) has guidelines for good `alt` text.
-
 You can also add [this Chrome extension](https://chrome.google.com/webstore/detail/wot-no-alt-text/kgbpjllbohhfbbpofhhofideflfcmpfh) that behaves the same way (you can click on the extension’s icon to toggle the stripes on and off for the the current tab).
+
+[This Webaim article](http://webaim.org/techniques/alttext/#context) has guidelines for good `alt` text.
 
 ## TASL + copyright
 
-In order to add TASL information to images, you can add the following pieces of pipe-delimited information in the ‘Copyright’ section of the details for an image in Prismic:
+In order to add [Title, Author, Subject, License (TASL)](https://wiki.creativecommons.org/wiki/Best_practices_for_attribution#Title.2C_Author.2C_Source.2C_License) information to images, you can add the following pieces of pipe-delimited information in the ‘Copyright’ section of the details for an image in Prismic:
 
 `title` | `author` | `sourceName` | `sourceLink` | `license` | `copyrightHolder` | `copyrightLink`
 
