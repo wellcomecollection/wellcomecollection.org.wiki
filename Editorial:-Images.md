@@ -34,3 +34,4 @@ If used, the `license` should be written as one of the following:
 | `CC-BY-NC`    | [CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0/)      |
 | `CC-BY-NC-ND` | [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/)      |
 
+[There is also a handy little tool to take a bit of the pain out of writing the info](https://s3-eu-west-1.amazonaws.com/tzitzit.wellcomecollection.org/index.html).
