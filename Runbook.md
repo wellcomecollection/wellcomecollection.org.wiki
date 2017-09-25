@@ -17,7 +17,7 @@ There are multiple places to look, here are the main ones, in order of simplicit
     ```
     You can get the instance's Public DNS name from the AWS console (EC2 => Instances)
   * run `docker ps` to list the containers.
-  * search for the `wellcome/wellcomecollection` container, copy the container ID
+  * search for the `wellcome/wellcomecollection` and/or `wellcome/wellcomecollection-nginx-proxy` containers, copy the container ID
   * run `docker logs ${CONTAINER_ID} | grep "500"`
 
 * __ALB logs__
