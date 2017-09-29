@@ -8,9 +8,9 @@ Feature flags are created and controlled from within Prismic and make use of two
 
 Feature cohorts are a way of splitting users into different groups. Feature flags can then make use of these groups to determine whether its members have features enabled or disabled.
 
-N.B. Currently the only way for a user to become a member of one of the cohorts is to set a cookie on their machine, which can be done from the /flags page.
+Currently the only way for a user to become permanent member of one of the cohorts is to set a cookie on their machine, which can be done from the /flags page.
 
-You can also pass the cohort in a url parameter, e.g. ?cohort=beta
+It is also possible to pass the cohort in a url parameter, e.g. ?cohort=beta. This doesn't persist and needs to be done each time you request a page.
 
 [[images/ff_page.gif]]
 
