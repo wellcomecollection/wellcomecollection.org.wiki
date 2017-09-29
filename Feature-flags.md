@@ -42,7 +42,7 @@ It is also possible to pass the cohort in a url parameter, e.g. ?cohort=beta. Th
 
 ### Feature Flags
 
-Feature flags are used to determine whether a particular feature is enabled or disabled for a particular group.
+Feature flags are used to determine whether a particular feature is enabled or disabled for a particular group, or carries a more specific value.
 
 #### Creating feature flags
 
