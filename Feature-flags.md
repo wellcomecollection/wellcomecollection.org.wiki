@@ -6,7 +6,7 @@ Feature flags are created and controlled from within Prismic and make use of two
 
 ### Feature Cohorts
 
-Feature cohorts are a way of splitting users into different groups. Feature flags can then make use of these groups to determine whether its members have features enabled or disabled.
+Feature cohorts are a way of splitting users into different groups. Feature flags can then make use of these groups to determine whether its members have features enabled or disabled, or whether the flag carries a particular value for that group.
 
 Currently the only way for a user to become permanent member of one of the cohorts is to set a cookie on their machine, which can be done from the /flags page.
 
