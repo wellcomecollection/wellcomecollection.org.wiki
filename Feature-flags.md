@@ -60,11 +60,12 @@ Feature flags are used to determine whether a particular feature is enabled or d
 
 4. Enter a name and description for the flag
 5. Click link under 'cohort settings' to add a cohort and then choose whether the flag should be on or off
-6. Click 'add a new element...' and repeat step 5, if you wish to add more cohorts
+6. Alternatively, you can add a value for the flag in the flagValue field. If this is done it will take precendence over any value in the flagStatus field.
+7. Click 'add a new element...' and repeat step 5, if you wish to add more cohorts
 
 [[images/flag_fill.gif]]
 
-7. Finally, click save, then publish and publish immediately
+8. Finally, click save, then publish and publish immediately
 
 [[images/save.gif]]
 
@@ -78,12 +79,15 @@ It's best to wrap feature flags around the minimum amount of code required to hi
 
 ### Use in modules
 ```JS
-    import {isFlagEnabled} from '../util/flag-status';
+    import {isFlagEnabled, getFlagValue} from '../util/flag-status';
     const [flags] = ctx.intervalCache.get('flags');
     const flagEnabled = isFlagEnabled(ctx.featuresCohort, '<name_of_flag>', flags);
+    const flagValue = getFlagValue(ctx.featuresCohort, '<name_of_flag>', flags);
     if (flagEnabled) {
             // do stuff
     };
+
+    // make use of flagValue somehow
 ```
 
 ### Use in views
@@ -91,14 +95,20 @@ It's best to wrap feature flags around the minimum amount of code required to hi
     {% if featuresCohort | isFlagEnabled('testFlag', featureFlags) %}
         // do stuff
     {% endif %}
+
+    {{ featuresCohort | getFlagValue('testFlag', featureFlags) }}
 ```
 
 ## Use in client side javascript
 ```JS
     import { featuresCohort, featureFlags } from './components/feature-flags';
-    import { isFlagEnabled } from './utils/flag-status';
-    
+    import { isFlagEnabled, getFlagValue } from './utils/flag-status';
+    const flagEnabled = isFlagEnabled(ctx.featuresCohort, '<name_of_flag>', flags);
+    const flagValue = getFlagValue(ctx.featuresCohort, '<name_of_flag>', flags);
+
     if(isFlagEnabled(featuresCohort, 'testFlag', featureFlags)) {
         // do stuff
     };
+
+    // make use of flagValue somehow
 ```
