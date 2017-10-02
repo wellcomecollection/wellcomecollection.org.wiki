@@ -103,8 +103,8 @@ It's best to wrap feature flags around the minimum amount of code required to hi
 ```JS
     import { featuresCohort, featureFlags } from './components/feature-flags';
     import { isFlagEnabled, getFlagValue } from './utils/flag-status';
-    const flagEnabled = isFlagEnabled(ctx.featuresCohort, '<name_of_flag>', flags);
-    const flagValue = getFlagValue(ctx.featuresCohort, '<name_of_flag>', flags);
+    const flagEnabled = isFlagEnabled(featuresCohort, '<name_of_flag>', featureFlags);
+    const flagValue = getFlagValue(featuresCohort, '<name_of_flag>', featureFlags);
 
     if(isFlagEnabled(featuresCohort, 'testFlag', featureFlags)) {
         // do stuff
