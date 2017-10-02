@@ -1,16 +1,20 @@
 # 500 Errors
 
+## Gotchas
+
+### CloudFront caches 30x responses.
+If you are doing work around Nginx, especially the redirection of traffic from v1 => v2, this has stung us a couple of times, so be sure to invalidate the cache after deploying your potential fix.
+
 ## Alerting
 
 ### CloudWatch alarm
-
 500 errors: we have a [CloudWatch alarm setup](https://wellcome.slack.com/apps/A0F81496D-email) to send an email to a [Slack Email app](https://wellcome.slack.com/apps/A0F81496D-email), which then sends an alert to #dotorg-explosions channel.
 
 ### [Sentry](sentry.io)
 Sentry is logging RUM on client errors from the client and server, both in separate projects within the service.
 
 ### Uptime robot
-[We have a public dashboard with uptime robot](https://stats.uptimerobot.com/x6RyoIGYR). The alert is sent to the #dotorg Slack channel and the other email addresses. 
+[We have a public dashboard with uptime robot](https://stats.uptimerobot.com/x6RyoIGYR). The alert is sent to the #dotorg Slack channel and the other email addresses.
 
 ## Debugging
 The email sent to the channel is not massively informative, but at least let's us know to go digging.
