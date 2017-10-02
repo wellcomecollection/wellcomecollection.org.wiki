@@ -75,7 +75,7 @@ Feature flags are used to determine whether a particular feature is enabled or d
 
 ## Using feature flags
 
-It's best to wrap feature flags around the minimum amount of code required to hide the feature from the user
+It's best to wrap feature flags around the minimum amount of code required to hide the feature from the user.
 
 ### Use in modules
 ```JS
@@ -112,3 +112,5 @@ It's best to wrap feature flags around the minimum amount of code required to hi
 
     // make use of flagValue somehow
 ```
+
+If the cohort a user belongs to, isn't attached to the flag you are testing against, then it falls back to the 'default' cohort settings. If those settings also don't exist, then isFlagEnabled will return false.
