@@ -60,7 +60,7 @@ Feature flags are used to determine whether a particular feature is enabled or d
 
 4. Enter a name and description for the flag
 5. Click link under 'cohort settings' to add a cohort and then choose whether the flag should be on or off
-6. Alternatively, you can add a value for the flag in the flagValue field. If this is done it will take precendence over any value in the flagStatus field.
+6. Additionally, you can add a value for the flag in the flagValue field.
 7. Click 'add a new element...' and repeat step 5, if you wish to add more cohorts
 
 [[images/flag_fill.gif]]
