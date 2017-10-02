@@ -2,7 +2,7 @@
 
 ## Alerting
 
-### CloudWatch alarm
+### CloudWatch alarm
 
 500 errors: we have a [CloudWatch alarm setup](https://wellcome.slack.com/apps/A0F81496D-email) to send an email to a [Slack Email app](https://wellcome.slack.com/apps/A0F81496D-email), which then sends an alert to #dotorg-explosions channel.
 
