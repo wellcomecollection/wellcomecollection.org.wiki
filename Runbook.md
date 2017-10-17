@@ -1,3 +1,8 @@
+# Routing
+To split traffic between the different apps that we have at the moment (Wellcome Collection Drupal, wellcomeimages.org, and the new NodeJS app) we have an Nginx router in front of it all.
+
+[This is what it looks like](https://docs.google.com/drawings/d/1v1wvGg2BKqyCsK1GpN_dvK7CNbufs9KXHKltAp0KPcU/edit?usp=sharing).
+
 # 500 Errors
 
 ## Gotchas
