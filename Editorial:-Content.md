@@ -16,4 +16,10 @@ __TODO:__
 * Remove the need to put fill in the number of articles in a series. This should be calculated from the schedule.
 * Remove the need to fill in "Position in series". This should be calculated from the schedule.
 
+# Curated lists <sup>beta</sup>
+Explore is our only curated list at the moment.
 
+The page is composed in the following fashion:
+* Static: Topped with the latest 4 articles
+* Editable: A list of digital stories can be added after (we suggest having 1)
+* Static: 6 further articles, reverse chronological
