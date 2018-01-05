@@ -10,12 +10,6 @@ Login to [Prismic](https://wellcomecollection.prismic.io).
 If you don't have a login, please email the Digital Experience team.
 
 
-## Preview
-You can go to a preview of your content from within Prismic, just use the all seeing eye in the top right hand side while editing content.
-
-Once you're in a preview, you can use the <a href="http://wat.wellcomecollection.org.s3-website-eu-west-1.amazonaws.com/">bookmarklet on the Wat page</a> to share the link. The link will expire over time however, so you might need to send a fresh link if they cannot access an old one.
-
-
 ## Make contact
 If you have any feedback, suggestions, or bugs, either grab us in person, let us know on the #digital-cms channel, or [file a bug in GitHub](https://github.com/wellcometrust/wellcomecollection.org/issues/new)
 
