@@ -18,3 +18,12 @@ Once you're in a preview, you can use the <a href="http://wat.wellcomecollection
 
 ## Make contact
 If you have any feedback, suggestions, or bugs, either grab us in person, let us know on the #digital-cms channel, or [file a bug in GitHub](https://github.com/wellcometrust/wellcomecollection.org/issues/new)
+
+
+## Prismic vs Wordpress
+You can tell if content is coming from Prismic or wordpress from the URL.
+
+Prismic URLs will be in the format of `/articles/We9Wqx4AAA5amD91` where as Wordpress will use Wordpress slugs `/series/the-outsiders`.
+
+All Prismic content can be previewed via the preview button in the top right.
+This includes series, articles etc.
