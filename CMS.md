@@ -1,8 +1,15 @@
+[Digital stories](https://github.com/wellcometrust/wellcomecollection.org/wiki/CMS:-Digital-stories)
+|
+[Images](https://github.com/wellcometrust/wellcomecollection.org/wiki/CMS:-Images)
+|
+[Preview](https://github.com/wellcometrust/wellcomecollection.org/wiki/CMS:-Preview)
+
 ## Overview
 Content management is being handled through [Prismic](https://prismic.io).
 
 This is a runbook for steps specific to content management for [Wellcome Collection](https://next.wellcomecollection.org)
 but you can find more thorough, generic guides in the [Prismic documentation](https://intercom.help/prismicio).
+
 
 
 ## Login
