@@ -1,4 +1,3 @@
-## Digital stories
 To create a digital story: [create a new Editorial series](https://wellcomecollection.prismic.io/documents~b=working&c=unclassified&l=en-gb/new-series*new/).
 
 Add a schedule under the "Schedule" tab.
