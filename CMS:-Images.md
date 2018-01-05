@@ -1,5 +1,10 @@
-## Alt text
+## Quirk
+At the moment, if you update the alt text or attribution (copyright), you will need to un-embed the image, and re-embed it for the changes to take affect.
 
+<img width="515" alt="image showing how to un-emebd content from prismic" src="https://user-images.githubusercontent.com/31692/34609357-4adae636-f214-11e7-8a62-6862f395886a.png">
+
+
+## Alt text
 When you preview an article out of Prismic, you’ll now be able to see if `alt` text is missing – any images without `alt` text will have an orange/green striped background.
 
 ![an image with alt text displaying what an image without alt text looks like in Prismic preview](https://user-images.githubusercontent.com/1394592/30656209-31976664-9e2b-11e7-808f-2750e3ede581.png)
@@ -8,8 +13,8 @@ You can also add [this Chrome extension](https://chrome.google.com/webstore/deta
 
 [This Webaim article](http://webaim.org/techniques/alttext/#context) has guidelines for good `alt` text.
 
-## TASL + copyright
 
+## Attribution (copyright)
 In order to add [Title, Author, Subject, License (TASL)](https://wiki.creativecommons.org/wiki/Best_practices_for_attribution#Title.2C_Author.2C_Source.2C_License) information to images, you can add the following pieces of pipe-delimited information in the ‘Copyright’ section of the details for an image in Prismic:
 
 `title` | `author` | `sourceName` | `sourceLink` | `license` | `copyrightHolder` | `copyrightLink`
