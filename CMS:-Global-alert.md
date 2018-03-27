@@ -13,6 +13,3 @@ In the `Content` section of Prismic, select `Global alert` from the `Type` dropd
 You can then edit the text and set whether the alert show be shown or not.
 
 ![screen shot 2018-03-27 at 12 44 08](https://user-images.githubusercontent.com/1394592/37965685-ced89e9a-31bd-11e8-9462-a31e9a91b2f7.png)
-
-Any changes should be visible on the site within about 5 minutes.
-
