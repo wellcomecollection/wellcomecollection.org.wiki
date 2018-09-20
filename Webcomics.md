@@ -29,3 +29,4 @@ We want the webcomic to be accessible to visually impaired readers, but we don't
 http://www.thingsinsquares.com/blog/online-webcomics-for-blind-vision-impaired/
 https://www.reddit.com/r/Blind/comments/37ow4i/looking_for_advice_for_a_webcomic_transcription/
 http://broodhollow.wikia.com/wiki/User_blog:Lianakerr/On_Describing_Comics
+http://www.explainxkcd.com/wiki/index.php/Main_Page
