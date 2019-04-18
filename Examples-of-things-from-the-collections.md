@@ -1,0 +1,118 @@
+## Text-based materials
+**Books**
+- https://wellcomelibrary.org/item/b22425123
+- https://wellcomecollection.org/works/a55dcp3h
+- Old, foreign book https://wellcomelibrary.org/item/b10187650
+- Landscape https://wellcomelibrary.org/item/b2928773x
+- Multiple volumes https://wellcomelibrary.org/item/b18031511
+- Third party, no physical location in library: https://wellcomecollection.org/works/ndwu4ce4 
+- Music https://wellcomecollection.org/works/ydmpcqn8
+- Partially digitised, title page only https://wellcomecollection.org/works/fj9m5q9a
+
+**Books - not digitised**
+- https://wellcomecollection.org/works/u2q27nrn
+- https://wellcomecollection.org/works/zt3wemq5
+- Student dissertation https://wellcomecollection.org/works/qr9r6qfd
+
+**PDFs**
+- https://wellcomelibrary.org/item/b29823547
+- https://wellcomelibrary.org/item/b28636028
+- https://wellcomecollection.org/works/dxy4nvxp
+- https://wellcomecollection.org/works/y58f8vpw 
+
+**Manuscripts**
+- Foreign language https://wellcomelibrary.org/item/b20662944
+- Different sized pages https://wellcomelibrary.org/item/b14850151
+- Includes spine and foldouts https://wellcomecollection.org/works/prrf9sds 
+- Asian manuscript https://wellcomecollection.org/works/s3n2xymp
+- Digitised Asian manuscript https://wellcomecollection.org/works/vbkrj68p
+- Ethiopic manuscript, not digitised https://wellcomecollection.org/works/c7zftv6c
+
+**Journals**
+- Chemist & Druggist https://wellcomelibrary.org/item/b19974760
+- Not digitised https://wellcomecollection.org/works/a9bdx997
+- The Lancet e-journal (no physical holdings) https://wellcomecollection.org/works/mky2ur2p
+
+## Visual materials
+**Artwork**
+- Painting https://wellcomecollection.org/works/j9xszjzn
+- Lithograph https://wellcomelibrary.org/item/b16804065
+- Square format https://wellcomelibrary.org/item/b11734358
+- Multiple images, no structural data https://search.wellcomelibrary.org/iii/encore/record/C__Rb1188422?lang=eng
+- Multiple images of same artwork, classed as Digital Images: https://wellcomecollection.org/works?query=b14658197
+- 15 prints: https://search.wellcomelibrary.org/iii/encore/record/C__Rb1188422?lang=eng
+
+**Artwork - not digitised**
+- https://wellcomecollection.org/works/fec7dt8d
+
+**Photos**
+https://wellcomelibrary.org/item/b11775105
+
+**Posters**
+- Landscape https://wellcomelibrary.org/item/b16637835
+
+**Ephemera**
+- Different sizes https://wellcomelibrary.org/item/b2868624x
+- Landscape https://wellcomelibrary.org/item/b17263815
+- Postcard https://wellcomelibrary.org/item/b20588094
+- 2 images front and back https://wellcomecollection.org/works/nzn2vaju
+- 2 images front and back https://wellcomecollection.org/works/c4cte399
+
+**Objects**
+- https://search.wellcomelibrary.org/iii/encore/record/C__Rb1588138?lang=eng
+- CD-ROM https://wellcomecollection.org/works/g6vx2tgx
+- 3D object, blank piece of paper https://wellcomecollection.org/works/agn7kcsc
+- Narwhal tusk https://wellcomecollection.org/works/th72q8u5
+- Map https://wellcomecollection.org/works/r2ksjmxt
+
+
+**Mixed materials**
+- https://wellcomecollection.org/works/s7mgjcyc
+
+## Time-based media
+- DVD, not digitised https://wellcomecollection.org/works/dfy6jasp
+- Video, not digitised https://wellcomecollection.org/works/ubj62hxv
+- Digitised video https://wellcomecollection.org/works/sx4p4b75
+- Sound recording, not digitised https://wellcomecollection.org/works/cqrpk67h
+- Digitised audio https://wellcomecollection.org/works/tp9njewm
+
+## Archives
+Letters https://wellcomelibrary.org/item/b19307214
+RAMC notebook https://wellcomecollection.org/works/tnz4fmex
+Patient ledger with index https://wellcomelibrary.org/item/b20016025
+
+## E-resources
+- E-book on ECCO https://wellcomecollection.org/works/s5geg6a9
+
+## Glyphs and scripts
+al-Abniyah ʻan ḥaqāyiq al-adwiyah : ya, Rawḍat al-uns wa-manfaʻat al-nafs
+http://catalogue.wellcomelibrary.org/record=b1305271~S12 
+
+Ḥeleḳ riʼshon [shelishi] mispar ha-ʻolamot o maʻaśeh ṭoviyah
+http://catalogue.wellcomelibrary.org/record=b1309167
+
+Recueil de secrets tirez de l'Harmonie du Cosmopolite et de divers auteurs célèbres Touchant la Pierre des Philosophes. Traduit de l'allemand et du latin par A. C. D. en 1640
+MS.4166: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27ms.4166%27%29
+
+Soleil, Jean Baptiste François (1798-1878)
+MS.4649: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27ms.4649%27%29
+
+
+L. Ascher, 'Infektiöse Respirationskrankheiten und ihre Bekämpfung'
+PP/GMG/F/4/3: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27pp%2Fgmg%2Ff%2F4%2F3%27%29
+
+'O cuidado com o jovem as influências no desenvolvimento' "Dois Pontos"
+PP/BOW/K.12/19: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27PP%2FBOW%2FK.12%2F19%27%29
+
+Gonzalez Urueña, Juan Manuel (1802-1854)
+WMS/Amer.84: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27wms%2Famer.84%27%29
+
+ Frans Peter Lindblom (1854-1897), Något om gymnastikens användning för kropsutbildningen
+MS.6056: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27ms.6056%27%29
+
+
+## Other resources
+Tom Crane has made this tool using our content: http://tomcrane.github.io/wellcome-today/gallery/gallery.html
+
+We catalogue websites. 
+Here's an example: https://wellcomecollection.org/works/nmu8s4rs
