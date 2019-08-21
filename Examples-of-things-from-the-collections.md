@@ -113,6 +113,6 @@ MS.6056: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini
 
 ## Other resources
 Tom Crane has made this tool using our content: http://tomcrane.github.io/wellcome-today/gallery/gallery.html
-
+And he's also made this list of tests and unwieldy items: https://github.com/wellcometrust/storage-service/blob/master/bagger/reference_data/b_numbers.md
 And @jennpb also made this list: https://docs.google.com/document/d/15s4Z9yp5wgnqZU918mQ1ssRFsWkOcmsQeBfishdGeTQ/edit
 
