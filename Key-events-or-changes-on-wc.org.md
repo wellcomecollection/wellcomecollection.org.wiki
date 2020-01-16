@@ -1,6 +1,7 @@
-# December 2019
-By December 2019 post-search filtering was available on https://wellcomecollection.org/works
-- sort by relevance/date ascending/date descending
-- by work type
-- images only: you can toggle between all collection and images only
-- dates: from and to
+
+
+24-10-19 | Sort by relevance / date ascending / date descending added to search results 
+22-11-19 | Work-type filter added to search results
+22-11-19 | Opt-in relevance ranker added to /works
+06-12-19 | Date filter added to search results
+20-12-19 | Images only toggle added to search results: you can toggle between all collection and images only
