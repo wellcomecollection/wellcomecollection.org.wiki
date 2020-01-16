@@ -1,5 +1,6 @@
 
-
+Date | Work
+--- | ---
 24-10-19 | Sort by relevance / date ascending / date descending added to search results 
 22-11-19 | Work-type filter added to search results
 22-11-19 | Opt-in relevance ranker added to /works
