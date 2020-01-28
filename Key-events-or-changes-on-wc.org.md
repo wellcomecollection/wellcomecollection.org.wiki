@@ -1,6 +1,7 @@
 
 Date | Work
 --- | ---
+12-2018 | Switched to v2 API containing Digital Images and Pictures only
 24-10-2019 | Sort by relevance / date ascending / date descending added to search results 
 22-11-2019 | Work-type filter added to search results
 22-11-2019 | Opt-in relevance ranker added to /works
