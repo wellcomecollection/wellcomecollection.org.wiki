@@ -10,3 +10,4 @@ Date | Work
 22-01-2020 | NewsletterPromo and refreshed /newsletter page split testing
 29-01-2020 | Ephemera made available to /works (in search, filter as format, and view)
 07-02-2020 | Licence info now coming from the catalogue API only, none from IIIF manifest, which also adds licence info to works which didn't have it because it wasn't in the IIIF manifest.
+10-02-2020 | Image search: selected image displays in a modal
