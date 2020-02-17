@@ -2,7 +2,7 @@
 **Books**
 - https://wellcomelibrary.org/item/b22425123
 - https://wellcomecollection.org/works/a55dcp3h
-- Old, foreign book https://wellcomelibrary.org/item/b10187650
+- Old, Latin book https://wellcomelibrary.org/item/b10187650
 - Landscape https://wellcomelibrary.org/item/b2928773x
 - Multiple volumes https://wellcomelibrary.org/item/b18031511
 - Third party, no physical location in library: https://wellcomecollection.org/works/ndwu4ce4 
