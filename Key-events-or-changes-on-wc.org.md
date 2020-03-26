@@ -12,3 +12,6 @@ Date | Work
 07-02-2020 | Licence info now coming from the catalogue API only, none from IIIF manifest, which also adds licence info to works which didn't have it because it wasn't in the IIIF manifest.
 10-02-2020 | Image search: selected image displays in a modal
 11-02-2020 | Explainer text for visually similar images added to image modal
+19-03-2020 | Simplified digitised content component available on /works pages
+19-03-2020 | Asian manuscripts made available on /works
+26-03-2020 | Single images can now be downloaded from the viewer
