@@ -14,6 +14,7 @@ Date | Work
 11-02-2020 | Explainer text for visually similar images added to image modal
 05-03-2020 | Alert message added to Visit Us for potential closure
 05-03-2020 | The books on Stories were updated
+18-03-2020 | Updating the homepage with text about the closure
 19-03-2020 | Simplified digitised content component available on /works pages
 19-03-2020 | Asian manuscripts made available on /works
 26-03-2020 | Single images can now be downloaded from the viewer
