@@ -18,3 +18,4 @@ Date | Work
 19-03-2020 | Simplified digitised content component available on /works pages
 19-03-2020 | Asian manuscripts made available on /works
 26-03-2020 | Single images can now be downloaded from the viewer
+01-04-2020 | Image size in pixels made visible to downloaders
