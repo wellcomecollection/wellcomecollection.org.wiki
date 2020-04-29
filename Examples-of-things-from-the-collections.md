@@ -27,7 +27,6 @@
 - Asian manuscript https://wellcomecollection.org/works/s3n2xymp
 - Digitised Asian manuscript https://wellcomecollection.org/works/vbkrj68p
 - Ethiopic manuscript, not digitised https://wellcomecollection.org/works/c7zftv6c
-- MS.1340 manuscript digitised with PDFs attached to the piece level records https://wellcomecollection.org/works?query=ms.1340
 
 **Journals**
 - Chemist & Druggist https://wellcomelibrary.org/item/b19974760
