@@ -57,6 +57,7 @@ https://wellcomelibrary.org/item/b11775105
 - Postcard https://wellcomelibrary.org/item/b20588094
 - 2 images front and back https://wellcomecollection.org/works/nzn2vaju
 - 2 images front and back https://wellcomecollection.org/works/c4cte399
+- 2 images front and back https://wellcomecollection.org/works/umwmmj9k
 
 **Objects**
 - https://search.wellcomelibrary.org/iii/encore/record/C__Rb1588138?lang=eng
