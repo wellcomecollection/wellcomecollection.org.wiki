@@ -20,3 +20,4 @@ Date | Work
 26-03-2020 | Single images can now be downloaded from the viewer
 01-04-2020 | Image size in pixels made visible to downloaders
 29-04-2020 | Content links on home page for Editorial team can give visibility to activities that fall outside our normal programme
+24-06-2020 | Filtered out restricted and closed digitised items
