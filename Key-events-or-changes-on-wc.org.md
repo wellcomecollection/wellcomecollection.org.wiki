@@ -23,3 +23,4 @@ Date | Work
 24-06-2020 | Filtered out restricted and closed digitised items
 14-08-2020 | Overview button removed from digitised works page
 17-08-2020 | Image search with linked images and works released
+23-09-2020 | Covid-19 reopening information added including update on homepage, https://wellcomecollection.org/covid-welcome-back and https://wellcomecollection.org/covid-book-your-ticket
