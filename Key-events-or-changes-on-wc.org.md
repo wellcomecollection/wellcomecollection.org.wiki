@@ -25,4 +25,4 @@ Date | Work
 17-08-2020 | Image search with linked images and works released
 23-09-2020 | Covid-19 reopening information added including update on homepage, https://wellcomecollection.org/covid-welcome-back and https://wellcomecollection.org/covid-book-your-ticket
 07-10-2020 | Wellcome Collection site updated for covid reopening
-12-10-2020 | More made available to search: <li>search results will include archive records, and all the bibliographic records, now including physical items</li><li>the search form now includes a filter for online / in library</li><li>the works page for archive items includes new components for orientating people with an archive and allowing them to browse the archive</li>
+12-10-2020 | More made available to search: <li>search results will include archive records, and all the bibliographic records, now including physical items</li><li>the search form now includes a filter for online / in library</li><li>the works page for archive items includes new components for orientating people with an archive and allowing them to browse the archive</li><li>new Collections top level section, and /works as the search results page</li>
