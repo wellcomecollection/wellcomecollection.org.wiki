@@ -27,3 +27,5 @@ Date | Work
 07-10-2020 | Wellcome Collection site updated for covid reopening
 12-10-2020 | More made available to search: <li>search results will include archive records, and all the bibliographic records, now including physical items</li><li>the search form now includes a filter for online / in library</li><li>the works page for archive items includes new components for orientating people with an archive and allowing them to browse the archive</li><li>new Collections top level section, and /works now as the search results page</li>
 04-11-2020 | Wellcome Collection site updated for covid reclosing at 5pm on 4th November 2020
+12-11-2020 | Able to search for ISSN; ISSN displays on works pages
+12-11-2020 | Able to search for internal dig code; dig code does not display on works page as is for internal use only
