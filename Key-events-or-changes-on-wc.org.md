@@ -30,3 +30,4 @@ Date | Work
 12-11-2020 | Able to search for ISSN; ISSN displays on works pages
 12-11-2020 | Able to search for internal dig code; dig code does not display on works page as is for internal use only
 17-11-2020 | Open with advisory notices added to viewer
+17-11-2020 | Thumbnails show in search results for all work types, not just pictures and digital images
