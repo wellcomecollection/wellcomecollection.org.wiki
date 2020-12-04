@@ -31,3 +31,4 @@ Date | Work
 12-11-2020 | Able to search for internal dig code; dig code does not display on works page as is for internal use only
 17-11-2020 | Open with advisory notices added to viewer
 17-11-2020 | Thumbnails show in search results for all work types, not just pictures and digital images
+04-12-2020 | Improvements to search UI including more obvious Catalogue and Images tabs, filters removed from /works/{id} page, adding a message when there are no image search results
