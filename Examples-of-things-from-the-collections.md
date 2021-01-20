@@ -108,7 +108,7 @@ Recueil de secrets tirez de l'Harmonie du Cosmopolite et de divers auteurs cél�
 MS.4166: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27ms.4166%27%29 / https://wellcomecollection.org/works/x72d6txb
 
 Soleil, Jean Baptiste François (1798-1878)
-MS.4649: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27ms.4649%27%29
+MS.4649: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27ms.4649%27%29 / https://wellcomecollection.org/works/trpmrgjf
 
 L. Ascher, 'Infektiöse Respirationskrankheiten und ihre Bekämpfung'
 PP/GMG/F/4/3: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27pp%2Fgmg%2Ff%2F4%2F3%27%29
