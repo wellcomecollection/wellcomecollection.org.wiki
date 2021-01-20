@@ -56,7 +56,7 @@
 - https://wellcomecollection.org/works/fec7dt8d
 
 **Photos**
-https://wellcomelibrary.org/item/b11775105
+- https://wellcomelibrary.org/item/b11775105 / https://wellcomecollection.org/works/ry9g6ebw
 
 **Posters**
 - Landscape https://wellcomelibrary.org/item/b16637835
