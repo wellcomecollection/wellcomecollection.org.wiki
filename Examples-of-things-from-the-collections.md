@@ -99,7 +99,7 @@
 
 ## Glyphs and scripts
 al-Abniyah ʻan ḥaqāyiq al-adwiyah : ya, Rawḍat al-uns wa-manfaʻat al-nafs
-http://catalogue.wellcomelibrary.org/record=b1305271~S12 
+http://catalogue.wellcomelibrary.org/record=b1305271~S12 / https://wellcomecollection.org/works/fgagev53
 
 Ḥeleḳ riʼshon [shelishi] mispar ha-ʻolamot o maʻaśeh ṭoviyah
 http://catalogue.wellcomelibrary.org/record=b1309167
