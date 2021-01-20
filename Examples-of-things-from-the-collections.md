@@ -14,7 +14,7 @@
 - https://wellcomecollection.org/works/a55dcp3h
 - Old, Latin book https://wellcomelibrary.org/item/b10187650 / https://wellcomecollection.org/works/ew22zxpz
 - Landscape https://wellcomelibrary.org/item/b2928773x / https://wellcomecollection.org/works/kd4c5txq
-- Multiple volumes https://wellcomelibrary.org/item/b18031511
+- Multiple volumes https://wellcomelibrary.org/item/b18031511 / https://wellcomecollection.org/works/ysmqsfhg
 - Third party, no physical location in library: https://wellcomecollection.org/works/ndwu4ce4 
 - Music https://wellcomecollection.org/works/ydmpcqn8
 - Partially digitised, title page only https://wellcomecollection.org/works/fj9m5q9a
