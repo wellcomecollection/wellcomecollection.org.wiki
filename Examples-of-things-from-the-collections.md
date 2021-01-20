@@ -13,7 +13,7 @@
 - https://wellcomelibrary.org/item/b22425123 / https://wellcomecollection.org/works/qb35esr8
 - https://wellcomecollection.org/works/a55dcp3h
 - Old, Latin book https://wellcomelibrary.org/item/b10187650 / https://wellcomecollection.org/works/ew22zxpz
-- Landscape https://wellcomelibrary.org/item/b2928773x
+- Landscape https://wellcomelibrary.org/item/b2928773x / https://wellcomecollection.org/works/kd4c5txq
 - Multiple volumes https://wellcomelibrary.org/item/b18031511
 - Third party, no physical location in library: https://wellcomecollection.org/works/ndwu4ce4 
 - Music https://wellcomecollection.org/works/ydmpcqn8
