@@ -90,7 +90,7 @@
 - Digitised audio https://wellcomecollection.org/works/tp9njewm
 
 ## Archives
-- Letters https://wellcomelibrary.org/item/b19307214
+- Letters https://wellcomelibrary.org/item/b19307214 / https://wellcomecollection.org/works/fz8rnfds
 - RAMC notebook https://wellcomecollection.org/works/tnz4fmex
 - Patient ledger with index https://wellcomelibrary.org/item/b20016025
 
