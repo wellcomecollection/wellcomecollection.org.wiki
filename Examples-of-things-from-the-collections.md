@@ -105,7 +105,7 @@ http://catalogue.wellcomelibrary.org/record=b1305271~S12 / https://wellcomecolle
 http://catalogue.wellcomelibrary.org/record=b1309167 / https://wellcomecollection.org/works/myeec9ht
 
 Recueil de secrets tirez de l'Harmonie du Cosmopolite et de divers auteurs célèbres Touchant la Pierre des Philosophes. Traduit de l'allemand et du latin par A. C. D. en 1640
-MS.4166: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27ms.4166%27%29
+MS.4166: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27ms.4166%27%29 / https://wellcomecollection.org/works/x72d6txb
 
 Soleil, Jean Baptiste François (1798-1878)
 MS.4649: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27ms.4649%27%29
