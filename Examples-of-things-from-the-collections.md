@@ -120,7 +120,7 @@ Gonzalez Urueña, Juan Manuel (1802-1854)
 WMS/Amer.84: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27wms%2Famer.84%27%29 / https://wellcomecollection.org/works/b22uvkp7
 
  Frans Peter Lindblom (1854-1897), Något om gymnastikens användning för kropsutbildningen
-MS.6056: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27ms.6056%27%29
+MS.6056: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27ms.6056%27%29 / https://wellcomecollection.org/works/na6e32u5
 
 ## Other resources
 Tom Crane has made this tool using our content: http://tomcrane.github.io/wellcome-today/gallery/gallery.html
