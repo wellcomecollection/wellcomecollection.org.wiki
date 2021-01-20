@@ -26,7 +26,7 @@
 
 **PDFs**
 - https://wellcomelibrary.org/item/b29823547 / https://wellcomecollection.org/works/yycbn2r4
-- https://wellcomelibrary.org/item/b28636028
+- https://wellcomelibrary.org/item/b28636028 / https://wellcomecollection.org/works/kancsfrz
 - https://wellcomecollection.org/works/dxy4nvxp
 - https://wellcomecollection.org/works/y58f8vpw 
 
