@@ -25,7 +25,7 @@
 - Student dissertation https://wellcomecollection.org/works/qr9r6qfd
 
 **PDFs**
-- https://wellcomelibrary.org/item/b29823547
+- https://wellcomelibrary.org/item/b29823547 / https://wellcomecollection.org/works/yycbn2r4
 - https://wellcomelibrary.org/item/b28636028
 - https://wellcomecollection.org/works/dxy4nvxp
 - https://wellcomecollection.org/works/y58f8vpw 
