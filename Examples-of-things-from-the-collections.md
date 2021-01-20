@@ -70,7 +70,7 @@
 - 2 images front and back https://wellcomecollection.org/works/umwmmj9k
 
 **Objects**
-- https://search.wellcomelibrary.org/iii/encore/record/C__Rb1588138?lang=eng
+- https://search.wellcomelibrary.org/iii/encore/record/C__Rb1588138?lang=eng / https://wellcomecollection.org/works/bk2r4a3w
 - CD-ROM https://wellcomecollection.org/works/g6vx2tgx
 - 3D object, blank piece of paper https://wellcomecollection.org/works/agn7kcsc
 - Narwhal tusk https://wellcomecollection.org/works/th72q8u5
