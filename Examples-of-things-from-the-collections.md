@@ -63,7 +63,7 @@
 
 **Ephemera**
 - Different sizes https://wellcomelibrary.org/item/b2868624x / https://wellcomecollection.org/works/mzfepu4d
-- Landscape https://wellcomelibrary.org/item/b17263815
+- Landscape https://wellcomelibrary.org/item/b17263815 / https://wellcomecollection.org/works/a8w82g22
 - Postcard https://wellcomelibrary.org/item/b20588094
 - 2 images front and back https://wellcomecollection.org/works/nzn2vaju
 - 2 images front and back https://wellcomecollection.org/works/c4cte399
