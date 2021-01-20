@@ -59,7 +59,7 @@
 - https://wellcomelibrary.org/item/b11775105 / https://wellcomecollection.org/works/ry9g6ebw
 
 **Posters**
-- Landscape https://wellcomelibrary.org/item/b16637835
+- Landscape https://wellcomelibrary.org/item/b16637835 / https://wellcomecollection.org/works/zg4g3gzd
 
 **Ephemera**
 - Different sizes https://wellcomelibrary.org/item/b2868624x
