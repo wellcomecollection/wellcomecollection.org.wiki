@@ -111,7 +111,7 @@ Soleil, Jean Baptiste François (1798-1878)
 MS.4649: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27ms.4649%27%29 / https://wellcomecollection.org/works/trpmrgjf
 
 L. Ascher, 'Infektiöse Respirationskrankheiten und ihre Bekämpfung'
-PP/GMG/F/4/3: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27pp%2Fgmg%2Ff%2F4%2F3%27%29
+PP/GMG/F/4/3: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27pp%2Fgmg%2Ff%2F4%2F3%27%29 / https://wellcomecollection.org/works/bx3ahjje
 
 'O cuidado com o jovem as influências no desenvolvimento' "Dois Pontos"
 PP/BOW/K.12/19: http://archives.wellcomelibrary.org/DServe/dserve.exe?dsqIni=Dserve.ini&dsqApp=Archive&dsqCmd=Show.tcl&dsqDb=Catalog&dsqPos=0&dsqSearch=%28AltRefNo%3D%27PP%2FBOW%2FK.12%2F19%27%29
