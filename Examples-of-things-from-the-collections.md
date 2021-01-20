@@ -92,7 +92,7 @@
 ## Archives
 - Letters https://wellcomelibrary.org/item/b19307214 / https://wellcomecollection.org/works/fz8rnfds
 - RAMC notebook https://wellcomecollection.org/works/tnz4fmex
-- Patient ledger with index https://wellcomelibrary.org/item/b20016025
+- Patient ledger with index https://wellcomelibrary.org/item/b20016025 / https://wellcomecollection.org/works/fz8rnfds
 
 ## E-resources
 - E-book on ECCO https://wellcomecollection.org/works/s5geg6a9
