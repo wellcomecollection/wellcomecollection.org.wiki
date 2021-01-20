@@ -39,7 +39,7 @@
 - Ethiopic manuscript, not digitised https://wellcomecollection.org/works/c7zftv6c
 
 **Journals**
-- Chemist & Druggist https://wellcomelibrary.org/item/b19974760
+- Chemist & Druggist https://wellcomelibrary.org/item/b19974760 / https://wellcomecollection.org/works/aayk4bsm
 - Not digitised https://wellcomecollection.org/works/a9bdx997
 - The Lancet e-journal (no physical holdings) https://wellcomecollection.org/works/mky2ur2p
 
