@@ -1,7 +1,7 @@
 - [Text-based materials](#text-based-materials)
 - [Visual materials](#visual-materials)
 - [Time-based media](#time-based-media)
-- [Archives](#aArchives)
+- [Archives](#archives)
 - [E-resources](#e-resources)
 - [Glyphs and scripts](#glyphs-and-scripts)
 - [Other resources](#other-resources)
