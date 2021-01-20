@@ -48,7 +48,7 @@
 - Painting https://wellcomecollection.org/works/j9xszjzn
 - Lithograph https://wellcomelibrary.org/item/b16804065 / https://wellcomecollection.org/works/dx2zvrpf
 - Square format https://wellcomelibrary.org/item/b11734358 / https://wellcomecollection.org/works/f44x2hm2
-- Multiple images, no structural data https://search.wellcomelibrary.org/iii/encore/record/C__Rb1188422?lang=eng
+- Multiple images, no structural data https://search.wellcomelibrary.org/iii/encore/record/C__Rb1188422?lang=eng / https://wellcomecollection.org/works/zjxv9byv
 - Multiple images of same artwork, classed as Digital Images: https://wellcomecollection.org/works?query=b14658197
 - 15 prints: https://search.wellcomelibrary.org/iii/encore/record/C__Rb1188422?lang=eng
 
