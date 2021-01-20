@@ -32,7 +32,7 @@
 
 **Manuscripts**
 - Foreign language https://wellcomelibrary.org/item/b20662944 / https://wellcomecollection.org/works/m6qq3tmp
-- Different sized pages https://wellcomelibrary.org/item/b14850151
+- Different sized pages https://wellcomelibrary.org/item/b14850151 / https://wellcomecollection.org/works/h5r9w9kn
 - Includes spine and foldouts https://wellcomecollection.org/works/prrf9sds 
 - Asian manuscript https://wellcomecollection.org/works/s3n2xymp
 - Digitised Asian manuscript https://wellcomecollection.org/works/vbkrj68p
