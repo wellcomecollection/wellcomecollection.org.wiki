@@ -10,7 +10,7 @@
 
 ## Text-based materials
 **Books**
-- https://wellcomelibrary.org/item/b22425123
+- https://wellcomelibrary.org/item/b22425123 / https://wellcomecollection.org/works/qb35esr8
 - https://wellcomecollection.org/works/a55dcp3h
 - Old, Latin book https://wellcomelibrary.org/item/b10187650
 - Landscape https://wellcomelibrary.org/item/b2928773x
