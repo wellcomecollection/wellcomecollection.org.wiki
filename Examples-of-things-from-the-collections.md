@@ -96,6 +96,7 @@
 
 ## E-resources
 - E-book on ECCO https://wellcomecollection.org/works/s5geg6a9
+- E-book on EEBO https://wellcomecollection.org/works/u7xtg8mj
 
 ## Glyphs and scripts
 al-Abniyah ʻan ḥaqāyiq al-adwiyah : ya, Rawḍat al-uns wa-manfaʻat al-nafs
