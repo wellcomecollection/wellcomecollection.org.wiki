@@ -18,6 +18,7 @@
 - Third party, no physical location in library: https://wellcomecollection.org/works/ndwu4ce4 
 - Music https://wellcomecollection.org/works/ydmpcqn8
 - Partially digitised, title page only https://wellcomecollection.org/works/fj9m5q9a
+- Book with unnumberred plates between numbered pages https://wellcomecollection.org/works/atn2dv7b
 
 **Books - not digitised**
 - https://wellcomecollection.org/works/u2q27nrn
