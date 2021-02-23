@@ -32,4 +32,4 @@ Date | Work
 17-11-2020 | Open with advisory notices added to viewer
 17-11-2020 | Thumbnails show in search results for all work types, not just pictures and digital images
 04-12-2020 | Improvements to search UI including more obvious Catalogue and Images tabs, filters removed from /works/{id} page, adding a message when there are no image search results
-<!-- 18-02-2021 | More filters added to search: contributors, subjects, genres, languages -->
+23-02-2021 | More filters added to search: contributors, subjects, genres, languages
