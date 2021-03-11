@@ -34,3 +34,4 @@ Date | Work
 04-12-2020 | Improvements to search UI including more obvious Catalogue and Images tabs, filters removed from /works/{id} page, adding a message when there are no image search results
 23-02-2021 | More filters added to catalogue search: contributors, subjects, genres, languages
 05-03-2021 | Licence filter added to image search
+11-03-2021 | Header part of primary section pages Visit Us, What's on, Stories, Collections, and Get involved (forthcoming): removed background images, using promos images to show what's on those pages.
