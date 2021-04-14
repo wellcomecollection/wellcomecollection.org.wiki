@@ -36,6 +36,7 @@ Date | Work
 05-03-2021 | Licence filter added to image search
 11-03-2021 | Header part of primary section pages Visit Us, What's on, Stories, Collections, and Get involved (forthcoming): removed background images, using promos images to show what's on those pages.
 17-03-2021 | More filters - Genres and Contributors - added to image search
+March 2021 | Redirects for wl.org put in place to go to wc.org
 April 2021 | Viewer: search within, navigate by document structure
 April 2021 | Online resource links made available
-April 2021 | Redirects for wl.org and digitised item pages put in place to go to wc.org
+14-04-2021 | WL digitised item pages redirected to wc.org
