@@ -38,6 +38,7 @@
 - Asian manuscript https://wellcomecollection.org/works/s3n2xymp
 - Digitised Asian manuscript https://wellcomecollection.org/works/vbkrj68p
 - Ethiopic manuscript, not digitised https://wellcomecollection.org/works/c7zftv6c
+- Various manuscripts bound together with structural metadata https://wellcomecollection.org/works/qnbjagb6
 
 **Journals**
 - Chemist & Druggist https://wellcomelibrary.org/item/b19974760 / https://wellcomecollection.org/works/aayk4bsm
