@@ -38,3 +38,4 @@ Date | Work
 17-03-2021 | More filters - Genres and Contributors - added to image search
 April 2021 | Viewer: search within, navigate by document structure
 April 2021 | Online resource links made available
+April 2021 | Redirects for wl.org and digitised item pages put in place to go to wc.org
