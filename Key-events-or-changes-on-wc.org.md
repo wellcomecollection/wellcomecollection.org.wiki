@@ -40,3 +40,4 @@ March 2021 | Redirects for wl.org put in place to go to wc.org
 April 2021 | Viewer: search within, navigate by document structure
 April 2021 | Online resource links made available
 14-04-2021 | WL digitised item pages redirected to wc.org
+30-04-2021 | Global navigation changes in header and footer: What we do replaced by new section Get involved; About us moved from What we do section to header and footer global navigation
