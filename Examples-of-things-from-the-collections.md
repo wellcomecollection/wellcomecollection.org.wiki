@@ -2,7 +2,7 @@
 - [Visual materials](#visual-materials)
 - [Time-based media](#time-based-media)
 - [Archives](#archives)
-- [Restricted access](restricted-access)
+- [Restricted access](#restricted-access)
 - [E-resources](#e-resources)
 - [Glyphs and scripts](#glyphs-and-scripts)
 - [Other resources](#other-resources)
