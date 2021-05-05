@@ -2,6 +2,7 @@
 - [Visual materials](#visual-materials)
 - [Time-based media](#time-based-media)
 - [Archives](#archives)
+- [Restricted access](restricted-access)
 - [E-resources](#e-resources)
 - [Glyphs and scripts](#glyphs-and-scripts)
 - [Other resources](#other-resources)
@@ -95,6 +96,9 @@
 - Letters https://wellcomelibrary.org/item/b19307214 / https://wellcomecollection.org/works/fz8rnfds
 - RAMC notebook https://wellcomecollection.org/works/tnz4fmex
 - Patient ledger with index https://wellcomelibrary.org/item/b20016025 / https://wellcomecollection.org/works/fz8rnfds
+
+## Restricted access
+- JDW/2/2/1010 https://wellcomecollection.org/works/pnud3fzb
 
 ## E-resources
 - E-book on ECCO https://wellcomecollection.org/works/s5geg6a9
