@@ -98,7 +98,8 @@
 - Patient ledger with index https://wellcomelibrary.org/item/b20016025 / https://wellcomecollection.org/works/fz8rnfds
 
 ## Restricted access
-- JDW/2/2/1010 https://wellcomecollection.org/works/pnud3fzb
+- Content advisory: JDW/2/2/1010 https://wellcomecollection.org/works/pnud3fzb
+- Restricted: Observationes circa viventia https://wellcomecollection.org/works/z8e3hfkn
 
 ## E-resources
 - E-book on ECCO https://wellcomecollection.org/works/s5geg6a9
