@@ -45,3 +45,4 @@ April 2021 | Online resource links made available
 17-06-2021 | Search performance improvement by turning down fuzziness; archives.wellcomelibrary.org redirected to wc.org
 29-07-2021 | Items information displaying on works pages (request button links to Encore)
 19-11-2021 | Tei are enabled by default now. As an example this work is a calm work that is now redirected to tei https://wellcomecollection.org/works/xv6yyvj5
+19-11-2021 | Reference numbers are now queryable in the same way as we treat identifiers e.g. https://wellcomecollection.org/works?query=2013i
