@@ -12,9 +12,9 @@ Date | Work
 07-02-2020 | Licence info now coming from the catalogue API only, none from IIIF manifest, which also adds licence info to works which didn't have it because it wasn't in the IIIF manifest.
 10-02-2020 | Image search: selected image displays in a modal
 11-02-2020 | Explainer text for visually similar images added to image modal
-05-03-2020 | Alert message added to Visit Us for potential closure
+05-03-2020 | Alert message added to Visit Us for potential closure (covid)
 05-03-2020 | The books on Stories were updated
-18-03-2020 | Updating the homepage with text about the closure
+18-03-2020 | Updating the homepage with text about the closure (covid)
 19-03-2020 | Simplified digitised content component available on /works pages
 19-03-2020 | Asian manuscripts made available on /works
 26-03-2020 | Single images can now be downloaded from the viewer
@@ -46,4 +46,4 @@ April 2021 | Online resource links made available
 29-07-2021 | Items information displaying on works pages (request button links to Encore)
 19-11-2021 | Tei are enabled by default now. As an example this work is a calm work that is now redirected to tei https://wellcomecollection.org/works/xv6yyvj5
 19-11-2021 | Reference numbers are now queryable in the same way as we treat identifiers e.g. https://wellcomecollection.org/works?query=2013i
-17-12-2021 | Home page and what's on journeys updated for covid closure from Friday 17 December 18.00
+17-12-2021 | Home page and what's on journeys updated, requesting disabled, for covid closure from Friday 17 December 18.00
