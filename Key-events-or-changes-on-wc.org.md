@@ -47,4 +47,5 @@ April 2021 | Online resource links made available
 19-11-2021 | Tei are enabled by default now. As an example this work is a calm work that is now redirected to tei https://wellcomecollection.org/works/xv6yyvj5
 19-11-2021 | Reference numbers are now queryable in the same way as we treat identifiers e.g. https://wellcomecollection.org/works?query=2013i
 17-12-2021 | Home page and what's on journeys updated, requesting disabled, for covid closure from Friday 17 December 18.00
+25-01-2022 | Wellcome Collection reopened to public
 20-01-2022 | [Databases page](https://wellcomecollection.org/pages/YDaP2BMAACUAT7DS) updated with OpenAthens links
