@@ -49,3 +49,4 @@ April 2021 | Online resource links made available
 17-12-2021 | Home page and what's on journeys updated, requesting disabled, for covid closure from Friday 17 December 18.00
 25-01-2022 | Wellcome Collection reopened to public after December 2021 covid closure
 20-01-2022 | [Databases page](https://wellcomecollection.org/pages/YDaP2BMAACUAT7DS) updated with OpenAthens links
+17-02-2022 | Featured Books on /stories can now be content managed by the Editorial team
