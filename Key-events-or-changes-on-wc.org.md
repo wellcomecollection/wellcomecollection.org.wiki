@@ -50,4 +50,4 @@ April 2021 | Online resource links made available
 25-01-2022 | Wellcome Collection reopened to public after December 2021 covid closure
 20-01-2022 | [Databases page](https://wellcomecollection.org/pages/YDaP2BMAACUAT7DS) updated with OpenAthens links
 17-02-2022 | Featured Books on /stories can now be content managed by the Editorial team
-08-03-2022 | Requesting for existing members put live
+08-03-2022 | Requesting for existing members put live; beta label and link removed
