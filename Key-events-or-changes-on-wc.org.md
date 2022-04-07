@@ -52,3 +52,4 @@ April 2021 | Online resource links made available
 17-02-2022 | Featured Books on [/stories](https://wellcomecollection.org/stories) can now be content managed by the Editorial team
 08-03-2022 | Requesting for existing library members put live
 09-03-2022 | Beta label and link on Collections page (/works) removed
+07-04-2022 | All site users moved onto secure cookies
