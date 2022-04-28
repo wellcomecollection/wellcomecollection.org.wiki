@@ -54,3 +54,4 @@ April 2021 | Online resource links made available
 09-03-2022 | Beta label and link on Collections page (/works) removed
 07-04-2022 | All site users moved onto secure cookies
 28-04-2022 | Location filtering is now more flexible. Was online or in the library. Now In the library is split into open shelves and closed stores
+28-04-2022 | It’s now possible to submit the search form without putting in a query
