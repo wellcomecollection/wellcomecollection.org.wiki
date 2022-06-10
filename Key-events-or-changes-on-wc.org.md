@@ -57,3 +57,5 @@ April 2021 | Online resource links made available
 28-04-2022 | It’s now possible to submit the search form without putting in a query
 16-05-2022 | Encore (https://search.wellcomelibrary.org) redirected to https://wellcomecollection.org/collections/
 25-05-2022 | Replaced Helvetica with Inter font
+31-05-2022 | Toggle added to allow turning off requesting
+06-06-2022 | Ticketing for hybrid (in venue and online) events added
