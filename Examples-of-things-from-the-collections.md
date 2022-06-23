@@ -46,6 +46,9 @@
 - Not digitised https://wellcomecollection.org/works/a9bdx997
 - The Lancet e-journal (no physical holdings) https://wellcomecollection.org/works/mky2ur2p
 
+**Very long title**
+- By command of the King of Kings [...] (1,000 word+ title) https://wellcomecollection.org/works/ebadq8c7
+
 ## Visual materials
 **Artwork**
 - Painting https://wellcomecollection.org/works/j9xszjzn
