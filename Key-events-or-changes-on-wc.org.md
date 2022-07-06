@@ -60,3 +60,4 @@ April 2021 | Online resource links made available
 31-05-2022 | Toggle added to allow turning off requesting
 06-06-2022 | Ticketing for hybrid (in venue and online) events added
 15-06-2022 | Requesting: pickup date dropdown added
+06-07-2022 | Simplified image rendering and improved image performance
