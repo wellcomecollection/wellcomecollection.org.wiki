@@ -61,3 +61,4 @@ April 2021 | Online resource links made available
 06-06-2022 | Ticketing for hybrid (in venue and online) events added
 15-06-2022 | Requesting: pickup date dropdown added
 06-07-2022 | Simplified image rendering and improved image performance
+20-07-2022 | Sign up made live on https://wellcomecollection.org/signup and via the library membership page at https://wellcomecollection.org/pages/X_2eexEAACQAZLBi
