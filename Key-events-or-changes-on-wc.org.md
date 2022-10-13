@@ -65,3 +65,4 @@ April 2021 | Online resource links made available
 08-08-2022 | OPAC http://catalogue.wellcomelibrary.org redirected to https://wellcomecollection.org/works for external users (internal users/those on the VPN can still access http://catalogue.wellcomelibrary.org)
 13-09-2022 | Image search results as new image grid
 26-09-2022 | Concepts pages put on production e.g. https://wellcomecollection.org/concepts/rkxvnhxt
+13-10-2022 | Exhibition guides brought out from behind a toggle
