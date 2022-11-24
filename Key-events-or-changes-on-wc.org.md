@@ -66,3 +66,4 @@ April 2021 | Online resource links made available
 13-09-2022 | Image search results as new image grid
 26-09-2022 | Concepts pages put on production e.g. https://wellcomecollection.org/concepts/rkxvnhxt
 13-10-2022 | [Exhibition guides](https://wellcomecollection.org/guides/exhibitions/) brought out from behind a toggle
+23-11-2022 | This month we migrated from using IIIF2 to IIIF3 in the viewer
