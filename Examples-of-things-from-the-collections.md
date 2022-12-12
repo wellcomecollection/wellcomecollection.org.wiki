@@ -49,6 +49,9 @@
 **Very long title**
 - By command of the King of Kings [...] (1,000 word+ title) https://wellcomecollection.org/works/ebadq8c7
 
+**Longish title**
+- A brief description of the future history of Europe ... (95 words) https://wellcomecollection.org/works/xasccdbe
+
 ## Visual materials
 **Artwork**
 - Painting https://wellcomecollection.org/works/j9xszjzn
