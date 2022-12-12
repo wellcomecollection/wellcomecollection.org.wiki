@@ -67,4 +67,4 @@ April 2021 | Online resource links made available
 26-09-2022 | Concepts pages put on production e.g. https://wellcomecollection.org/concepts/rkxvnhxt
 13-10-2022 | [Exhibition guides](https://wellcomecollection.org/guides/exhibitions/) brought out from behind a toggle
 23-11-2022 | This month we migrated from using IIIF2 to IIIF3 in the viewer
-10-12-2022 | Onsite shop reopened (not sure what changed on the web site)
+10-12-2022 | Physical shop reopened (not sure what changed on the web site)
