@@ -68,3 +68,4 @@ April 2021 | Online resource links made available
 13-10-2022 | [Exhibition guides](https://wellcomecollection.org/guides/exhibitions/) brought out from behind a toggle
 23-11-2022 | This month we migrated from using IIIF2 to IIIF3 in the viewer
 09-12-2022 | Physical shop reopened (not sure what changed on the web site)
+30-01-2023 | [Search](https://wellcomecollection.org/search) for all site content has been taken out from behind a toggle (but you still need to know the correct URL to be able to access the pages)
