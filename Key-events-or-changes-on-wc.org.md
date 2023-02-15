@@ -69,3 +69,4 @@ April 2021 | Online resource links made available
 23-11-2022 | This month we migrated from using IIIF2 to IIIF3 in the viewer
 09-12-2022 | Physical shop reopened (not sure what changed on the web site)
 30-01-2023 | [Search](https://wellcomecollection.org/search) for all site content has been taken out from behind a toggle (but you still need to know the correct URL to be able to access the pages)
+09-02-2023 | Complete snapshots of the images API made available similar to the snapshots for the works API
