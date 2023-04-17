@@ -71,3 +71,4 @@ April 2021 | Online resource links made available
 30-01-2023 | [Search](https://wellcomecollection.org/search) for all site content has been taken out from behind a toggle (but you still need to know the correct URL to be able to access the pages)
 09-02-2023 | Complete snapshots of the images API made available similar to the snapshots for the works API
 20-02-2023 | Search redirected from https://wellcomecollection.org/works to https://wellcomecollection.org/search with global search in the header
+03-04-2023 | New story format, short film, added to web site e.g. https://wellcomecollection.org/articles/ZCveVxQAAB3yVIsY
