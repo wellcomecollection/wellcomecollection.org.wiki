@@ -73,3 +73,4 @@ April 2021 | Online resource links made available
 20-02-2023 | Search redirected from https://wellcomecollection.org/works to https://wellcomecollection.org/search with global search in the header
 03-04-2023 | New story format, short film, added to web site e.g. https://wellcomecollection.org/articles/ZCveVxQAAB3yVIsY
 25-04-2023 | Updated search box on Collections landing and works pages to align with search box elsewhere on the site
+05-03-2023 | Types/Techniques (genres) now have concept pages, e.g. [songs](https://wellcomecollection.org/concepts/cfxnfvnc)
