@@ -76,3 +76,4 @@ April 2021 | Online resource links made available
 05-03-2023 | Types/Techniques (genres) now have concept pages, e.g. [songs](https://wellcomecollection.org/concepts/cfxnfvnc)
 07-06-2023 | Accession numbers are now displayed and searchable on wc.org, e.g. https://wellcomecollection.org/works/c9ygfnxh 
 09-06-2023 | Filters for stories by format https://wellcomecollection.org/search/stories
+19-06-2023 | Item viewer made available to use when javascript is disabled
