@@ -77,4 +77,5 @@ April 2021 | Online resource links made available
 07-06-2023 | Accession numbers are now displayed and searchable on wc.org, e.g. https://wellcomecollection.org/works/c9ygfnxh 
 09-06-2023 | Filters for stories by format https://wellcomecollection.org/search/stories
 19-06-2023 | Item viewer made available to use when javascript is disabled
+20-06-2023 | Images search can now be filtered by year https://wellcomecollection.org/search/images
 03-07-2023 | Image search can be sorted by relevance, oldest to newest or newest to oldest https://wellcomecollection.org/search/images
