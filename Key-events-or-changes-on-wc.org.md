@@ -79,5 +79,5 @@ April 2021 | Online resource links made available
 19-06-2023 | Item viewer made available to use when javascript is disabled
 20-06-2023 | Images search can now be filtered by year https://wellcomecollection.org/search/images
 03-07-2023 | Image search can be sorted by relevance, oldest to newest or newest to oldest https://wellcomecollection.org/search/images
-12-07-2023 | Main viewer now works without javascript, which is better for users without javascript (and is less code for us to maintain)
+12-07-2023 | The main viewer now works without javascript, which is better for users without javascript (and is less code for us to maintain)
 17-07-23 | Filters for stories search by Contributor(s) https://wellcomecollection.org/search/stories. You can filter through the highest 20 contributors of that individual search. (i.e - a blank search will list the overall highest 20 contributors).
