@@ -2,7 +2,6 @@
 Date | Work
 --- | ---
 20/02/2023 | Global search live
-20/02/2023 | bug in images global search. flicks back to images before going to search/images
 11/10/2022 | Double counting of catalogue item views fixed
 13/11/2021 | 13/11/2021-22/11/2021 Segment not tracking search. Can only impute numbers
 11/11/2021 | 11/11/2021-21/11/2021 no data while conversion* index changed to conversion-metrics-prod.
