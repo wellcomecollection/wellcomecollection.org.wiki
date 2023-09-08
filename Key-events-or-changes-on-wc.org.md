@@ -26,6 +26,7 @@ Date | Work
 23-09-2020 | Covid-19 reopening information added including update on homepage, https://wellcomecollection.org/covid-welcome-back and https://wellcomecollection.org/covid-book-your-ticket
 07-10-2020 | Wellcome Collection site updated for covid reopening
 12-10-2020 | More made available to search: <li>search results will include archive records, and all the bibliographic records, now including physical items</li><li>the search form now includes a filter for online / in library</li><li>the works page for archive items includes new components for orientating people with an archive and allowing them to browse the archive</li><li>new Collections top level section, and /works now as the search results page</li>
+29/10/2020 | date filters deployed
 04-11-2020 | Wellcome Collection site updated for covid reclosing at 5pm on 4th November 2020
 12-11-2020 | Able to search for ISSN; ISSN displays on works pages
 12-11-2020 | Able to search for internal dig code; dig code does not display on works page as is for internal use only
@@ -70,7 +71,7 @@ April 2021 | Online resource links made available
 09-12-2022 | Physical shop reopened (not sure what changed on the web site)
 30-01-2023 | [Search](https://wellcomecollection.org/search) for all site content has been taken out from behind a toggle (but you still need to know the correct URL to be able to access the pages)
 09-02-2023 | Complete snapshots of the images API made available similar to the snapshots for the works API
-20-02-2023 | Search redirected from https://wellcomecollection.org/works to https://wellcomecollection.org/search with global search in the header
+20-02-2023 | Search redirected from https://wellcomecollection.org/works to https://wellcomecollection.org/search with global search in the header. Global search deployed.
 03-04-2023 | New story format, short film, added to web site e.g. https://wellcomecollection.org/articles/ZCveVxQAAB3yVIsY
 25-04-2023 | Updated search box on Collections landing and works pages to align with search box elsewhere on the site
 05-03-2023 | Types/Techniques (genres) now have concept pages, e.g. [songs](https://wellcomecollection.org/concepts/cfxnfvnc)
