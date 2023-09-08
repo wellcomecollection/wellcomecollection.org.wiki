@@ -1,7 +1,7 @@
 
 Date | Work
 --- | ---
-20/02/2023 | Global search live
+
 13/11/2021 | 13/11/2021-22/11/2021 Segment not tracking search. Can only impute numbers
 11/11/2021 | 11/11/2021-21/11/2021 no data while conversion* index changed to conversion-metrics-prod.
 17/05/2021 | Item view definition: (page.name:item or page.name:image) and (page.query.canvas.number:1 or NOT page.query.canvas.number:*) and NOT (source:viewer/paginator). Stats start being produced from Kibana visualisation
@@ -12,7 +12,6 @@ Date | Work
 01/12/2020 | search definition: (page.name:images or page.name:works) and page.query.query:\ and properties.totalResults:\ and (page.query.page:1 OR NOT page.query.page:*)
 01/12/2020 | works page view definition: page.name:work and page.query.id:*
 13/10/2020 | filters introduced. topic buttons removed, whole API available, images API created
-29/10/2019 | date filters deployed
 29/10/2019 | New index search_relevance_implicit. Created when bug in tracking_search index identified: does not pick up first search. 
 
 
