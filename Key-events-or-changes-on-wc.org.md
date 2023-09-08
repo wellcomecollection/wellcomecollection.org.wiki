@@ -1,7 +1,7 @@
 
 Date | Work
 --- | ---
-12-2018 | Switched to v2 API containing Digital Images and Pictures only
+01-12-2018 | Switched to v2 API containing Digital Images and Pictures only
 24-10-2019 | Sort by relevance / date ascending / date descending added to search results 
 22-11-2019 | Work-type filter added to search results
 22-11-2019 | Opt-in relevance ranker added to /works
@@ -26,7 +26,7 @@ Date | Work
 23-09-2020 | Covid-19 reopening information added including update on homepage, https://wellcomecollection.org/covid-welcome-back and https://wellcomecollection.org/covid-book-your-ticket
 07-10-2020 | Wellcome Collection site updated for covid reopening
 12-10-2020 | More made available to search: <li>search results will include archive records, and all the bibliographic records, now including physical items</li><li>the search form now includes a filter for online / in library</li><li>the works page for archive items includes new components for orientating people with an archive and allowing them to browse the archive</li><li>new Collections top level section, and /works now as the search results page</li>
-29/10/2020 | date filters deployed
+29-10-2020 | date filters deployed
 04-11-2020 | Wellcome Collection site updated for covid reclosing at 5pm on 4th November 2020
 12-11-2020 | Able to search for ISSN; ISSN displays on works pages
 12-11-2020 | Able to search for internal dig code; dig code does not display on works page as is for internal use only
