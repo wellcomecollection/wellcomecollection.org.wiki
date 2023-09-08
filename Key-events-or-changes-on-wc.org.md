@@ -83,4 +83,5 @@ April 2021 | Online resource links made available
 12-07-2023 | The main viewer now works without javascript, which is better for users without javascript (and is less code for us to maintain)
 17-07-23 | Filters for stories search by Contributor(s) https://wellcomecollection.org/search/stories. You can filter through the highest 20 contributors of that individual search. (i.e - a blank search will list the overall highest 20 contributors).
 31-07-2023 | Text to speech with Amazon Polly made available on production on 10 articles for testing [#1031](https://github.com/wellcomecollection/wellcomecollection.org/issues/10031)
+07-08-2023 | Total user numbers and Collections users are now reported with a reduction for spammers
 14-08-2023 | Updated newsletter promo deployed with new design and additional functionality to opt in to marketing consent [#10069](https://github.com/wellcomecollection/wellcomecollection.org/issues/10069)
