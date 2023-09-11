@@ -69,12 +69,14 @@ April 2021 | Online resource links made available
 13-10-2022 | [Exhibition guides](https://wellcomecollection.org/guides/exhibitions/) brought out from behind a toggle
 23-11-2022 | This month we migrated from using IIIF2 to IIIF3 in the viewer
 09-12-2022 | Physical shop reopened (not sure what changed on the web site)
+25-01-2023 | Chinese spam starts appearing in search terms
 30-01-2023 | [Search](https://wellcomecollection.org/search) for all site content has been taken out from behind a toggle (but you still need to know the correct URL to be able to access the pages)
 09-02-2023 | Complete snapshots of the images API made available similar to the snapshots for the works API
 20-02-2023 | Search redirected from https://wellcomecollection.org/works to https://wellcomecollection.org/search with global search in the header. Global search deployed.
 03-04-2023 | New story format, short film, added to web site e.g. https://wellcomecollection.org/articles/ZCveVxQAAB3yVIsY
 25-04-2023 | Updated search box on Collections landing and works pages to align with search box elsewhere on the site
 05-03-2023 | Types/Techniques (genres) now have concept pages, e.g. [songs](https://wellcomecollection.org/concepts/cfxnfvnc)
+26-05-2023 | Implemented spam detection heuristic #9857, #9866. Heuristic blocks search but does not block site page views.
 07-06-2023 | Accession numbers are now displayed and searchable on wc.org, e.g. https://wellcomecollection.org/works/c9ygfnxh 
 09-06-2023 | Filters for stories by format https://wellcomecollection.org/search/stories
 19-06-2023 | Item viewer made available to use when javascript is disabled
