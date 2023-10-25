@@ -87,3 +87,4 @@ April 2021 | Online resource links made available
 31-07-2023 | Text to speech with Amazon Polly made available on production on 10 articles for testing [#1031](https://github.com/wellcomecollection/wellcomecollection.org/issues/10031)
 07-08-2023 | Total user numbers and Collections users are now reported with a reduction for spammers
 14-08-2023 | Updated newsletter promo deployed with new design and additional functionality to opt in to marketing consent [#10069](https://github.com/wellcomecollection/wellcomecollection.org/issues/10069)
+12-09-2023 | Text to speech with Amazon Polly removed from production after inconconclusive experiment results.
