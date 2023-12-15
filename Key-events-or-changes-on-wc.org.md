@@ -88,3 +88,4 @@ April 2021 | Online resource links made available
 07-08-2023 | Total user numbers and Collections users are now reported with a reduction for spammers
 14-08-2023 | Updated newsletter promo deployed with new design and additional functionality to opt in to marketing consent [#10069](https://github.com/wellcomecollection/wellcomecollection.org/issues/10069)
 12-09-2023 | Text to speech with Amazon Polly removed from production after inconconclusive experiment results.
+18-12-2023 | Added rules to Web Application Firewall (WAF) to reduce bots/spam [#10510](https://github.com/wellcomecollection/wellcomecollection.org/pull/10510)
