@@ -89,4 +89,4 @@ April 2021 | Online resource links made available
 14-08-2023 | Updated newsletter promo deployed with new design and additional functionality to opt in to marketing consent [#10069](https://github.com/wellcomecollection/wellcomecollection.org/issues/10069)
 12-09-2023 | Text to speech with Amazon Polly removed from production after inconconclusive experiment results.
 18-12-2023 | Added rules to Web Application Firewall (WAF) to reduce bots/spam [#10510](https://github.com/wellcomecollection/wellcomecollection.org/pull/10510)
-09-04-2024 | Events added to site search
+09-04-2024 | Events added to site search (to join searching the catalogue, images and stories)
