@@ -27,10 +27,12 @@
 - Student dissertation https://wellcomecollection.org/works/qr9r6qfd
 
 **PDFs**
-- https://wellcomelibrary.org/item/b29823547 / https://wellcomecollection.org/works/yycbn2r4
-- https://wellcomelibrary.org/item/b28636028 / https://wellcomecollection.org/works/kancsfrz
-- https://wellcomecollection.org/works/dxy4nvxp
-- https://wellcomecollection.org/works/y58f8vpw 
+- https://wellcomelibrary.org/item/b29823547 / https://wellcomecollection.org/works/yycbn2r4 - not identified as born digital
+- https://wellcomelibrary.org/item/b28636028 / https://wellcomecollection.org/works/kancsfrz - not identified as born digital
+- https://wellcomecollection.org/works/dxy4nvxp - not identified as born digital
+- https://wellcomecollection.org/works/y58f8vpw - not identified as born digital
+https://wellcomecollection.org/works/pmv8cncs - identified as born digital
+https://wellcomecollection.org/works/zfcm2zku - identified as born digital
 
 **Manuscripts**
 - Foreign language https://wellcomelibrary.org/item/b20662944 / https://wellcomecollection.org/works/m6qq3tmp
