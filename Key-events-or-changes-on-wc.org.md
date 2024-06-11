@@ -90,3 +90,4 @@ April 2021 | Online resource links made available
 12-09-2023 | Text to speech with Amazon Polly removed from production after inconconclusive experiment results.
 18-12-2023 | Added rules to Web Application Firewall (WAF) to reduce bots/spam [#10510](https://github.com/wellcomecollection/wellcomecollection.org/pull/10510)
 09-04-2024 | Events added to site search (to join searching the catalogue, images and stories)
+04-06-2024 | All website visitors are being presented with our new cookie consent banner. This gives our users more transparency and the option to manage their cookie preferences. 
