@@ -107,10 +107,11 @@ https://wellcomecollection.org/works/zfcm2zku - identified as born digital
 - Patient ledger with index https://wellcomelibrary.org/item/b20016025 / https://wellcomecollection.org/works/fz8rnfds
 
 **Born digital**
-- GRL/DUR/A/6a Confocal disk https://wellcomecollection.org/works/yhgvjsga
+- Text document<br>
+PP/JPN/B/1 The Whitehall Years https://wellcomecollection.org/works/nqt9ef6u <br>
+GRL/DUR/A/6a Confocal disk https://wellcomecollection.org/works/yhgvjsga 
 - ART/COO/A/3/1 Nature Healing Art ... https://wellcomecollection.org/works/cj6wsn55
-- Text document: PP/JPN/B/1 The Whitehall Years https://wellcomecollection.org/works/nqt9ef6u
- 
+
 
 
 ## Restricted access
