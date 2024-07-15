@@ -113,6 +113,7 @@ GRL/DUR/A/6a Confocal disk https://wellcomecollection.org/works/yhgvjsga
 - jpgs: ART/COO/A/3/1 Nature Healing Art ... https://wellcomecollection.org/works/cj6wsn55
 - renderable (images): PP/MDM/A/5 Mission photos https://wellcomecollection.org/works/nu6usm7g
 - pps, exe, dll, lst, mp3: SA/WFO/J/4 Overview of the WFOT minimum standards for education https://wellcomecollection.org/works/dn9jwck6
+- doc, ppt, xls, txt, pdf: SA/SRH/B/41/2 Digital versions of material from the meeting https://wellcomecollection.org/works/dj9fxm66
 
 
 ## Restricted access
