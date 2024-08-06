@@ -31,8 +31,8 @@
 - https://wellcomelibrary.org/item/b28636028 / https://wellcomecollection.org/works/kancsfrz - not identified as born digital
 - https://wellcomecollection.org/works/dxy4nvxp - not identified as born digital
 - https://wellcomecollection.org/works/y58f8vpw - not identified as born digital
-https://wellcomecollection.org/works/pmv8cncs - identified as born digital
-https://wellcomecollection.org/works/zfcm2zku - identified as born digital
+- https://wellcomecollection.org/works/pmv8cncs - identified as born digital
+- https://wellcomecollection.org/works/zfcm2zku - identified as born digital
 
 **Manuscripts**
 - Foreign language https://wellcomelibrary.org/item/b20662944 / https://wellcomecollection.org/works/m6qq3tmp
@@ -50,7 +50,6 @@ https://wellcomecollection.org/works/zfcm2zku - identified as born digital
 
 **Very long title**
 - By command of the King of Kings [...] (1,000 word+ title) https://wellcomecollection.org/works/ebadq8c7
-- https://wellcomecollection.org/works?query=password
 
 **Longish titles**
 - The accomplish'd ladies delight ... (138 words) https://wellcomecollection.org/works/cve4dn84
