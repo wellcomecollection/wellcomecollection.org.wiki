@@ -93,3 +93,4 @@ April 2021 | Online resource links made available
 04-06-2024 | All website visitors are being presented with our new cookie consent banner. This gives our users more transparency and the option to manage their cookie preferences. 
 27-08-2024 | Deepstore items now available for off-site requesting (when Sierra record allows/is updated)
 28-08-2024 | 'Archives - Digital' format now available for born digital archives works https://wellcomecollection.org/search/works?workType=hdig; search by shelfmark available e.g. https://wellcomecollection.org/search/works?query=EPB%2FENCY, https://wellcomecollection.org/search/works?query=FTY.S.AL
+04-09-2024 | Born digital files made availalble to download from works pages
