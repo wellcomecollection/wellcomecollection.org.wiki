@@ -92,8 +92,6 @@ Do not update. Superseded by https://www.notion.so/wellcometrust/Examples-of-thi
 **Mixed materials**
 - https://wellcomecollection.org/works/s7mgjcyc
 
-**Websites**
-- ArtUK https://wellcomecollection.org/works/nmu8s4rs
 
 ## Time-based media
 - DVD, not digitised https://wellcomecollection.org/works/dfy6jasp
