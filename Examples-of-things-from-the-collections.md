@@ -1,3 +1,5 @@
+Do not update. Superseded by https://www.notion.so/wellcometrust/Examples-of-things-from-the-collections-1376687658a1807583bac1896fa36198
+
 - [Text-based materials](#text-based-materials)
 - [Visual materials](#visual-materials)
 - [Time-based media](#time-based-media)
@@ -61,7 +63,7 @@
 - Square format https://wellcomelibrary.org/item/b11734358 / https://wellcomecollection.org/works/f44x2hm2
 - Multiple images, no structural data https://search.wellcomelibrary.org/iii/encore/record/C__Rb1188422?lang=eng / https://wellcomecollection.org/works/zjxv9byv
 - Multiple images of same artwork, classed as Digital Images: https://wellcomecollection.org/works?query=b14658197
-- 15 prints: https://search.wellcomelibrary.org/iii/encore/record/C__Rb1188422?lang=eng
+- 8 prints: https://search.wellcomelibrary.org/iii/encore/record/C__Rb1188422?lang=eng
 
 **Artwork - not digitised**
 - https://wellcomecollection.org/works/fec7dt8d
