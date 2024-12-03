@@ -96,3 +96,4 @@ April 2021 | Online resource links made available
 04-09-2024 | Born digital files (https://wellcomecollection.org/search/works?workType=hdig&availabilities=online) made available to download from works pages e.g. https://wellcomecollection.org/works/nqt9ef6u
 October 2024 | Staff roles can now fiew restricted items online
 October 2024 | New URL structure in place (readable URLs) with URL redirects completed
+02-12-2024 | Change to concept pages to remove 'dead ends': now using concept identifiers rather than the text label to determine what appears on a concept page
