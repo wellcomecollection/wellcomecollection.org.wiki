@@ -100,3 +100,4 @@ October 2024 | New URL structure in place (readable URLs) with URL redirects com
 10-12-2024 | Recommended stories block added to stories
 08-01-2025 | Explore more / you may be interested in can be added to the end of a story e.g. https://wellcomecollection.org/stories/the-personal-cost-of-mental-illness
 09-01-2025 | Recommended stories block moved to after 15 paras https://wellcomecollection.org/stories/the-personal-cost-of-mental-illness / not shown if fewer than 15 paras https://wellcomecollection.org/stories/mistakes-and-perfect-medicine
+07-02-2025 | Access types made available in events search https://wellcomecollection.org/search/events
