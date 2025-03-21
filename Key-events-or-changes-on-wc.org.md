@@ -102,4 +102,5 @@ October 2024 | New URL structure in place (readable URLs) with URL redirects com
 09-01-2025 | Recommended stories block moved to after 15 paras https://wellcomecollection.org/stories/the-personal-cost-of-mental-illness / not shown if fewer than 15 paras https://wellcomecollection.org/stories/mistakes-and-perfect-medicine
 07-02-2025 | Access types made available in events search https://wellcomecollection.org/search/events
 11-02-2025 | Access types made queryable in events https://wellcomecollection.org/search/events?query=british+sign+language
-27-02-2025 | New all search made live 
+27-02-2025 | New all search made live
+20-03-2025 | New concepts index now in prod, so e.g. FRESHWATER is now [Fresh water](https://wellcomecollection.org/concepts/awnwwjv3) 
