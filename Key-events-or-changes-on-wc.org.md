@@ -104,3 +104,4 @@ October 2024 | New URL structure in place (readable URLs) with URL redirects com
 11-02-2025 | Access types made queryable in events https://wellcomecollection.org/search/events?query=british+sign+language
 27-02-2025 | New all search made live
 20-03-2025 | New concepts index now in prod, so e.g. FRESHWATER is now [Fresh water](https://wellcomecollection.org/concepts/awnwwjv3) 
+01-05-2025 | Updated audio player made available - see audio guides at https://wellcomecollection.org/guides/exhibitions
