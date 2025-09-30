@@ -120,8 +120,8 @@ GRL/DUR/A/6a Confocal disk https://wellcomecollection.org/works/yhgvjsga
 
 
 ## Restricted access
-- Content advisory: JDW/2/2/1010 https://wellcomecollection.org/works/pnud3fzb | viewer: https://wellcomecollection.org/works/pnud3fzb/items
-- Restricted: Observationes circa viventia https://wellcomecollection.org/works/rp9jnamu | viewer: https://wellcomecollection.org/works/rp9jnamu/items
+- Content advisory: JDW/2/2/1010 https://wellcomecollection.org/works/pnud3fzb | viewer: https://wellcomecollection.org/works/pnud3fzb/items (image 2)
+- Restricted: Observationes circa viventia https://wellcomecollection.org/works/rp9jnamu | viewer: https://wellcomecollection.org/works/rp9jnamu/items (whole item)
 
 ## E-resources
 - E-book on ECCO https://wellcomecollection.org/works/s5geg6a9
