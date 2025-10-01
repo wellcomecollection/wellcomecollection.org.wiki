@@ -122,6 +122,9 @@ GRL/DUR/A/6a Confocal disk https://wellcomecollection.org/works/yhgvjsga
 ## Restricted access
 - Content advisory: JDW/2/2/1010 https://wellcomecollection.org/works/pnud3fzb | viewer: https://wellcomecollection.org/works/pnud3fzb/items (image 2)
 - Restricted: Observationes circa viventia https://wellcomecollection.org/works/rp9jnamu | viewer: https://wellcomecollection.org/works/rp9jnamu/items (whole item)
+- Restricted: De arte medendi libri XII ex veterum et recentiorum medicorum sententia https://wellcomecollection.org/works/k2jjvqk2 | viewer: https://wellcomecollection.org/works/k2jjvqk2/items (whole item)
+- Restricted audio: Caesarean section : lower segment technique. Part 1. | https://wellcomecollection.org/works/esd6gs3s | viewer: https://wellcomecollection.org/works/esd6gs3s/items
+- Restricted video: Osaka Story | https://wellcomecollection.org/works/zsgh5y3z | viewer https://wellcomecollection.org/works/zsgh5y3z/items
 
 ## E-resources
 - E-book on ECCO https://wellcomecollection.org/works/s5geg6a9
