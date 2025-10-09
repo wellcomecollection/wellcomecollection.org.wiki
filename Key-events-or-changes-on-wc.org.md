@@ -109,3 +109,4 @@ October 2024 | New URL structure in place (readable URLs) with URL redirects com
 15-07-2025 | Linking to works from text e.g. at https://wellcomecollection.org/stories/bleeding-healthy
 28-07-2025 | New person theme pages now out for everyone from behind a toggle e.g. Florence Nightingale https://wellcomecollection.org/concepts/gk2eca5r. More at https://wellcome.slack.com/archives/C1PK7TS0L/p1753697555651699
 11-09-2025 | (Yellow) section headers changed from next to headers to above them https://wellcome.slack.com/archives/C3TQSF63C/p1757583803918609
+08-10-2025 | Landing pages aligned and headers simplified https://app.slack.com/client/T0442CG7E/CUA669WHH
