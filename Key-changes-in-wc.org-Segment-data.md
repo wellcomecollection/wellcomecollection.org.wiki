@@ -1,6 +1,7 @@
 
 Date | Work
 --- | ---
+27/10/205 | Segment removed from codebase https://github.com/wellcomecollection/wellcomecollection.org/issues/12288
 07/08/2023 | Spam activity is tagged by properties.looksLikeSpam:true
 13/11/2021 | 13/11/2021-22/11/2021 Segment not tracking search. Can only impute numbers
 11/11/2021 | 11/11/2021-21/11/2021 no data while conversion* index changed to conversion-metrics-prod.
