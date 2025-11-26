@@ -112,3 +112,4 @@ October 2024 | New URL structure in place (readable URLs) with URL redirects com
 08-10-2025 | Landing pages aligned and headers simplified https://app.slack.com/client/T0442CG7E/CUA669WHH
 16-10-2025 | New collections landing page made public https://wellcomecollection.org/collections - new branding, tyepwriter suggestion in search box (new), new browse by theme section, new online section, access the collections online or in person (links to existing page), new inside our collections section (links to stories), new types of materials + numbers section, about out collections (links to existing pages)
 17-11-2025 | Promo cards for daily tours added back to What's On (they were removed with covid-19 closure)
+26-11-2025 | Display stories on works pages e.g. https://wellcomecollection.org/works/tq2ajvhq
