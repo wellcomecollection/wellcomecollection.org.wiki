@@ -114,3 +114,4 @@ October 2024 | New URL structure in place (readable URLs) with URL redirects com
 17-11-2025 | Promo cards for daily tours added back to What's On (they were removed with covid-19 closure)
 26-11-2025 | Display stories on works pages e.g. https://wellcomecollection.org/works/tq2ajvhq
 09-12-2025 | The new 'New Online' page showcases some of the recently digitised works from the collection for our users to browse. It's linked from the [Collections landing page](https://wellcomecollection.org/collections) and you can explore it here: https://wellcomecollection.org/collections/new-online
+20-01-2023 | Exhibitions search - now available as part of the [Events search](https://wellcomecollection.org/search/events). Users can filter with the ["Exhibitions" "Event types" filter](https://wellcomecollection.org/search/events?format=050ff9da-f8b6-4b15-9054-cbfca48766bc).
