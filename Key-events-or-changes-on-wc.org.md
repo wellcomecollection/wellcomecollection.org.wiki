@@ -117,4 +117,4 @@ October 2024 | New URL structure in place (readable URLs) with URL redirects com
 20-01-2023 | Exhibitions search - now available as part of the [Events search](https://wellcomecollection.org/search/events). Users can filter with the ["Exhibitions" "Event types" filter](https://wellcomecollection.org/search/events?format=050ff9da-f8b6-4b15-9054-cbfca48766bc).
 03-02-2026 | Two-column layout is now on. Any pages with the in-page navigation component (which would previously display before the content) will now display in two columns, with the menu on the left and the content on the right, e.g. the [accessibility page](https://wellcomecollection.org/visit-us/accessibility)
 02-03-2026 | Re-designed [accessibility information page](https://wellcomecollection.org/visit-us/accessibility) is now available for everyone
-05-05-2026 | Extended viewer released 
+05-05-2026 | We're now live with new capability for the collection item viewer - it can now display not just images, but also videos, pdfs and audio files. It can also manage works where there are multiple files within a work using the Contents section of the viewer for users to navigate between files.
