@@ -120,4 +120,4 @@ October 2024 | New URL structure in place (readable URLs) with URL redirects com
 05-05-2026 | We're now live with new capability for the collection item viewer - it can now display not just images, but also videos, pdfs and audio files. It can also manage works where there are multiple files within a work using the Contents section of the viewer for users to navigate between files.
 09-06-2026 | Exhibition pages and Collection content toggle is on for the public, so [Tenderness and rage](https://wellcomecollection.org/exhibitions/tenderness-and-rage) has more stuff 
 02-07-2026 | Removed the file tree and replaced it with the 'View' button for born digital works e.g. https://wellcomecollection.org/works/gn2ktyyw
-07-07-2026 | Related collection themes now live on the exhibition page e.g. https://wellcomecollection.org/exhibitions/tenderness-and-rage
+07-07-2026 | Related collection themes now live on the exhibition page https://wellcomecollection.org/exhibitions/tenderness-and-rage
