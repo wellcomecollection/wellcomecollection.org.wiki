@@ -123,3 +123,4 @@ October 2024 | New URL structure in place (readable URLs) with URL redirects com
 07-07-2026 | Related collection themes now live on the exhibition page https://wellcomecollection.org/exhibitions/tenderness-and-rage
 08-09-2026 | iPads are in Tenderness and Rage. A first for us to have an online experience installed in the venue.
 17-09-2026 | Refactored item viewer made available publicly. This doesn't change any appearance or functionality but will have improved the code base and devs familiarity with it.
+28-09-2026 | Archive Collection level pages toggle was made public showing the new layout for collection level pages
