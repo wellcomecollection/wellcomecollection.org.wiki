@@ -125,3 +125,4 @@ October 2024 | New URL structure in place (readable URLs) with URL redirects com
 17-09-2026 | Refactored item viewer made available publicly. This doesn't change any appearance or functionality but will have improved the code base and devs familiarity with it.
 28-09-2026 | Archive Collection level pages toggle was made public showing the new layout for collection level pages
 29-09-2026 | The public catalogue (https://wellcomecollection.org/collections) was switched to the new Axiell Collections-based pipeline, from the CALM-based pipeline.
+09-11-2026 | Thematic browsing: categories made public https://wellcomecollection.org/collections/people-and-organisations and image sidebar preview made public https://wellcomecollection.org/search/images
