@@ -128,3 +128,4 @@ October 2024 | New URL structure in place (readable URLs) with URL redirects com
 09-11-2026 | Thematic browsing: categories made public https://wellcomecollection.org/collections/people-and-organisations and image sidebar preview made public https://wellcomecollection.org/search/images
 18-11-2026 | Resizeable image search sidebar preview made public
 25-11-2026 | Navigation added to image search sidebar preview
+26-11-2026 | You can now browse to other archive types from the bottom of an archive type page: https://wellcomecollection.org/collections/archives/wt
