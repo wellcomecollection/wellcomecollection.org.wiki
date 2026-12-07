@@ -130,3 +130,4 @@ October 2024 | New URL structure in place (readable URLs) with URL redirects com
 25-11-2026 | Navigation added to image search sidebar preview
 26-11-2026 | You can now browse to other archive types from the bottom of an archive type page: https://wellcomecollection.org/collections/archives/wt
 03-12-2026 | Resizing the image sidebar now also scales the image up/down https://wellcomecollection.org/search/images?query=pear#sggeffe6; image search results now use a masonry layout
+04-12-2026 | Related archives tab made live https://wellcomecollection.org/works/dupg64pv#related
