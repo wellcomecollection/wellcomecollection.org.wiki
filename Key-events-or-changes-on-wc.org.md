@@ -132,4 +132,4 @@ October 2024 | New URL structure in place (readable URLs) with URL redirects com
 03-12-2026 | Resizing the image sidebar now also scales the image up/down https://wellcomecollection.org/search/images?query=pear#sggeffe6; image search results now use a masonry layout
 04-12-2026 | Related archives tab made live https://wellcomecollection.org/works/dupg64pv#related
 07-12-2026 | 'No search results' pages no longer link to digital@wellcomecollection.org. Catalogue and images no search results link to library@wellcomecollection.org; All, Events and Stories now link to the contact us page https://wellcomecollection.org/contact-us
-17-12-2026 | The access column is live for the smaller archives: https://wellcomecollection.org/works/dupg64pv#contents
+17-12-2026 | The access column is live for the smaller https://wellcomecollection.org/works/dupg64pv#contents and larger https://wellcomecollection.org/works/hm5hrdp5#contents archives
